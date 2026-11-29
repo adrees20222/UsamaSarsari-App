@@ -37,7 +37,7 @@ class _SarfToolScreenState extends State<SarfToolScreen> {
   String _dictMasdar = '';
   String _dictMeaning = '';
   String _dictTransitivity = '';
-  List<List<String>> _templates = [];
+  List<MapEntry<String, List<String>>> _gardanEntries = [];
 
   static final _tashkeelRegex = RegExp(r'[\u064B-\u065F\u0670\u06D6-\u06ED]');
 
@@ -111,9 +111,10 @@ class _SarfToolScreenState extends State<SarfToolScreen> {
       final r1 = root[0];
       final r2 = root[1];
       final r3 = root[2];
-      final rawTemplates = data['templates'] as List<dynamic>;
-      final parsed = rawTemplates.map((g) {
-        final list = g as List<dynamic>;
+      final rawTemplates = data['templates'];
+      final List<MapEntry<String, List<String>>> parsed = [];
+
+      List<String> substituteList(List<dynamic> list) {
         return list.map((cell) {
           return cell
               .toString()
@@ -121,20 +122,36 @@ class _SarfToolScreenState extends State<SarfToolScreen> {
               .replaceAll('{2}', r2)
               .replaceAll('{3}', r3);
         }).toList();
-      }).toList();
+      }
+
+      if (rawTemplates is Map) {
+        rawTemplates.forEach((key, value) {
+          if (value is List) {
+            parsed.add(MapEntry(key.toString(), substituteList(value)));
+          }
+        });
+      } else if (rawTemplates is List) {
+        for (var i = 0; i < rawTemplates.length; i++) {
+          final value = rawTemplates[i];
+          if (value is List) {
+            final title = i < _gardans.length ? _gardans[i] : 'گردان ${i + 1}';
+            parsed.add(MapEntry(title, substituteList(value)));
+          }
+        }
+      }
 
       if (!mounted) return;
       setState(() {
-        _templates = parsed;
+        _gardanEntries = parsed;
         _dictMasdar = (data['dict_masdar'] ?? '').toString();
         _dictMeaning = (data['dict_meaning'] ?? '').toString();
         _dictTransitivity = (data['dict_transitivity'] ?? '').toString();
         _loading = false;
       });
-    } catch (_) {
+    } catch (e) {
       if (!mounted) return;
       setState(() {
-        _error = 'انٹرنیٹ کنکشن درکار ہے یا سرور سے رابطہ نہیں ہو سکا۔';
+        _error = 'سرور سے رابطہ یا ڈیٹا پڑھنے میں دشواری: $e';
         _loading = false;
       });
     }
@@ -259,7 +276,10 @@ class _SarfToolScreenState extends State<SarfToolScreen> {
                             queryParameters: {'action': 'search_sigha', 'q': q},
                           );
                           final list = (res.data is Map)
-                              ? (res.data['results'] ?? res.data['data'] ?? []) as List<dynamic>
+                              ? (res.data['sighas'] ??
+                                      res.data['results'] ??
+                                      res.data['data'] ??
+                                      []) as List<dynamic>
                               : (res.data as List<dynamic>? ?? []);
                           setModalState(() {
                             results = list;
@@ -283,10 +303,31 @@ class _SarfToolScreenState extends State<SarfToolScreen> {
                           itemCount: results.length,
                           itemBuilder: (ctx, i) {
                             final item = results[i];
+                            if (item is Map) {
+                              final word = (item['word_ar'] ?? '').toString();
+                              final sigha = (item['sigha_name'] ?? '').toString();
+                              final gardan = (item['gardan'] ?? '').toString();
+                              final bab = (item['bab'] ?? '').toString();
+                              final root = (item['root'] ?? '').toString();
+                              final meaning = (item['meaning'] ?? '').toString();
+                              return Card(
+                                child: ListTile(
+                                  title: Text(
+                                    '$word — $sigha',
+                                    style: const TextStyle(
+                                      fontFamily: 'AlQalam',
+                                      fontSize: 20,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                  subtitle: Text(
+                                    '$gardan • باب: $bab • مادہ: $root${meaning.isNotEmpty ? ' • $meaning' : ''}',
+                                  ),
+                                ),
+                              );
+                            }
                             return Card(
-                              child: ListTile(
-                                title: Text(item.toString()),
-                              ),
+                              child: ListTile(title: Text(item.toString())),
                             );
                           },
                         ),
@@ -436,14 +477,13 @@ class _SarfToolScreenState extends State<SarfToolScreen> {
           Expanded(
             child: ListView.builder(
               padding: const EdgeInsets.fromLTRB(14, 4, 14, 16),
-              itemCount: _templates.length,
+              itemCount: _gardanEntries.length,
               itemBuilder: (context, index) {
-                final title = index < _gardans.length
-                    ? _gardans[index]
-                    : 'گردان ${index + 1}';
+                final entry = _gardanEntries[index];
+                final title = entry.key;
                 if (!_matchesCategory(title)) return const SizedBox.shrink();
 
-                final forms = _templates[index];
+                final forms = entry.value;
                 return Card(
                   margin: const EdgeInsets.only(bottom: 10),
                   child: ExpansionTile(
