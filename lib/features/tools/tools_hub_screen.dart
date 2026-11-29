@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'arabic_roots_screen.dart';
 import 'hisab_kitab_screen.dart';
+import 'sarf_tool_screen.dart';
 import 'urdu_barqi_qaida_screen.dart';
 import 'zambeel_tool_screen.dart';
 
@@ -15,6 +16,14 @@ class ToolsHubScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tools = [
+      (
+        title: 'علم الصرف ٹول',
+        subtitle: '35 گردانیں، 45 ابواب، 13 اقسام، صیغہ تلاش اور صرفی قواعد',
+        badge: 'مکمل صرفی انجن',
+        icon: Icons.account_tree_outlined,
+        color: const Color(0xFF0F766E),
+        screen: const SarfToolScreen(),
+      ),
       (
         title: 'اردو برقی قاعدہ',
         subtitle: '55 حروف اور 635 الفاظ کی صوتی و تصویری مشق',

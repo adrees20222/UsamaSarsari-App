@@ -4,6 +4,7 @@ import '../../core/data/data_repository.dart';
 import '../library/urdu_reader_screen.dart';
 import '../tools/arabic_roots_screen.dart';
 import '../tools/hisab_kitab_screen.dart';
+import '../tools/sarf_tool_screen.dart';
 import '../tools/urdu_barqi_qaida_screen.dart';
 import '../tools/zambeel_tool_screen.dart';
 
@@ -88,6 +89,11 @@ class _GlobalSearchScreenState extends ConsumerState<GlobalSearchScreen> {
               children: [
                 Text('فوری ٹولز', style: Theme.of(context).textTheme.titleLarge),
                 const SizedBox(height: 8),
+                ListTile(
+                  leading: const Icon(Icons.account_tree_outlined),
+                  title: const Text('علم الصرف ٹول'),
+                  onTap: () => Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const SarfToolScreen())),
+                ),
                 ListTile(
                   leading: const Icon(Icons.abc),
                   title: const Text('اردو برقی قاعدہ'),

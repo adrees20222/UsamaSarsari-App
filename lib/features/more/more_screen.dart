@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:url_launcher/url_launcher.dart';
 import '../../core/data/data_repository.dart';
 import '../../core/settings/app_settings.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/update/app_update_service.dart';
+import '../../core/widgets/in_app_web_screen.dart';
+import 'about_screen.dart';
+import 'donate_screen.dart';
+import 'policies_screen.dart';
 
 class MoreScreen extends ConsumerWidget {
   const MoreScreen({super.key});
@@ -105,25 +108,38 @@ class MoreScreen extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.info_outline),
                   title: const Text('تعارف (محمد اسامہ سَرسَری)'),
-                  onTap: () => _openUrl('https://usamasarsari.com/about-sarsari/'),
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
+                  ),
                 ),
                 const Divider(height: 1),
                 ListTile(
                   leading: const Icon(Icons.question_answer_outlined),
                   title: const Text('استقبالیہ / سوال جواب'),
-                  onTap: () => _openUrl('https://usamasarsari.com/istiqbalia/'),
+                  onTap: () => _openInApp(
+                    context,
+                    'استقبالیہ / سوال جواب',
+                    'https://usamasarsari.com/istiqbalia/',
+                  ),
                 ),
                 const Divider(height: 1),
                 ListTile(
                   leading: const Icon(Icons.volunteer_activism_outlined),
                   title: const Text('تعاون (Donate)'),
-                  onTap: () => _openUrl('https://www.usamasarsari.com/donate/'),
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(builder: (_) => const DonateScreen()),
+                  ),
                 ),
                 const Divider(height: 1),
                 ListTile(
                   leading: const Icon(Icons.privacy_tip_outlined),
                   title: const Text('پرائیویسی پالیسی اور شرائط'),
-                  onTap: () => _openUrl('https://usamasarsari.com/policies.html'),
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(builder: (_) => const PoliciesScreen()),
+                  ),
                 ),
                 const Divider(height: 1),
                 ListTile(
@@ -168,7 +184,12 @@ class MoreScreen extends ConsumerWidget {
     );
   }
 
-  Future<void> _openUrl(String url) async {
-    await launchUrl(Uri.parse(url), mode: LaunchMode.inAppBrowserView);
+  void _openInApp(BuildContext context, String title, String url) {
+    Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (_) => InAppWebScreen(title: title, url: url),
+      ),
+    );
   }
 }

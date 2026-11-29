@@ -31,6 +31,7 @@ void main() {
     expect(find.text('ہوم'), findsWidgets);
     expect(find.text('کتب و دیوان'), findsWidgets);
     expect(find.text('مزید'), findsWidgets);
+    expect(find.text('علم الصرف ٹول'), findsOneWidget);
     expect(find.text('اردو برقی قاعدہ'), findsOneWidget);
     expect(find.text('ایک ہزار عربی مادے'), findsOneWidget);
     await tester.scrollUntilVisible(find.text('زنبیل ٹول'), 200);

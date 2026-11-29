@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:url_launcher/url_launcher.dart';
 import '../../core/data/data_repository.dart';
 import '../../core/models/portal_models.dart';
+import '../../core/widgets/in_app_web_screen.dart';
 import 'urdu_reader_screen.dart';
 
 class LibraryScreen extends ConsumerStatefulWidget {
@@ -160,7 +160,13 @@ class _LibraryScreenState extends ConsumerState<LibraryScreen>
                   final url = b.link.startsWith('http')
                       ? b.link
                       : 'https://usamasarsari.com${b.link}';
-                  launchUrl(Uri.parse(url), mode: LaunchMode.inAppBrowserView);
+                  Navigator.pop(ctx);
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(
+                      builder: (_) => InAppWebScreen(title: b.title, url: url),
+                    ),
+                  );
                 },
                 icon: const Icon(Icons.menu_book),
                 label: Text(b.isFree ? 'کتاب کھولیں' : 'تفصیل / حاصل کریں (${b.price})'),

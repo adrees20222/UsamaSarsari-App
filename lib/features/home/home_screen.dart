@@ -3,8 +3,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/data/data_repository.dart';
 import '../../core/models/portal_models.dart';
+import '../../core/widgets/in_app_web_screen.dart';
 import '../tools/arabic_roots_screen.dart';
 import '../tools/hisab_kitab_screen.dart';
+import '../tools/sarf_tool_screen.dart';
 import '../tools/urdu_barqi_qaida_screen.dart';
 import '../tools/zambeel_tool_screen.dart';
 
@@ -20,6 +22,10 @@ class HomeScreen extends ConsumerWidget {
 
   void _openItem(BuildContext context, ProjectItem item) {
     final link = item.link.toLowerCase();
+    if (link.contains('sarf-tool')) {
+      Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const SarfToolScreen()));
+      return;
+    }
     if (link.contains('urdu-barqi-qaida')) {
       Navigator.push(context, MaterialPageRoute<void>(builder: (_) => const UrduBarqiQaidaScreen()));
       return;
@@ -41,10 +47,15 @@ class HomeScreen extends ConsumerWidget {
       return;
     }
 
-    final uri = link.startsWith('http')
-        ? Uri.parse(item.link)
-        : Uri.parse('https://usamasarsari.com${item.link}');
-    launchUrl(uri, mode: LaunchMode.inAppBrowserView);
+    final targetUrl = link.startsWith('http')
+        ? item.link
+        : 'https://usamasarsari.com${item.link}';
+    Navigator.push(
+      context,
+      MaterialPageRoute<void>(
+        builder: (_) => InAppWebScreen(title: item.title, url: targetUrl),
+      ),
+    );
   }
 
   @override
@@ -177,6 +188,7 @@ class HomeScreen extends ConsumerWidget {
               scrollDirection: Axis.horizontal,
               child: Row(
                 children: [
+                  _quickToolChip(context, 'علم الصرف ٹول', Icons.account_tree_outlined, const SarfToolScreen()),
                   _quickToolChip(context, 'اردو برقی قاعدہ', Icons.abc, const UrduBarqiQaidaScreen()),
                   _quickToolChip(context, 'ایک ہزار عربی مادے', Icons.translate, const ArabicRootsScreen()),
                   _quickToolChip(context, 'حساب کتاب ٹول', Icons.calculate, const HisabKitabScreen()),
