@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new tool, improvement, or UI enhancement
+title: "[Feature]: "
+labels: [ "enhancement" ]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      description: Describe what you would like to see added or improved.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Why is this useful?
+      description: How does this improve the Urdu/Arabic learning or reading experience?
+    validations:
+      required: false
