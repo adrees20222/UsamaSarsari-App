@@ -1,0 +1,6002 @@
+[
+    {
+        "root": "ب ت ر",
+        "masdar": "بتر",
+        "translation": "کاٹنا",
+        "mustamalat": "ابتر"
+    },
+    {
+        "root": "ب ح ث",
+        "masdar": "بحث",
+        "translation": "کھوجنا",
+        "mustamalat": "بحث، باحث، مباحثہ، مبحث"
+    },
+    {
+        "root": "ب ح ر",
+        "masdar": "بحر",
+        "translation": "سمندر ہونا",
+        "mustamalat": "بحر، بحیرہ"
+    },
+    {
+        "root": "ب خ ل",
+        "masdar": "بخل",
+        "translation": "کنجوسی کرنا",
+        "mustamalat": "بخل، بخیل"
+    },
+    {
+        "root": "ب د ع",
+        "masdar": "بدعت",
+        "translation": "نیا کام کرنا",
+        "mustamalat": "بدعت، بدیع، ابداع"
+    },
+    {
+        "root": "ب د ل",
+        "masdar": "بدل",
+        "translation": "بدلنا",
+        "mustamalat": "بدلہ، بدل، تبدیل، متبادل، مبادلہ"
+    },
+    {
+        "root": "ب ذ ر",
+        "masdar": "بذر",
+        "translation": "بیج بونا",
+        "mustamalat": "بذر، تبذیر"
+    },
+    {
+        "root": "ب ذ ل",
+        "masdar": "بذل",
+        "translation": "خرچ کرنا",
+        "mustamalat": "بذل، مبتذل"
+    },
+    {
+        "root": "ب ر د",
+        "masdar": "برد",
+        "translation": "ٹھنڈا ہونا",
+        "mustamalat": "بارد، برودت، برد"
+    },
+    {
+        "root": "ب ر ز",
+        "masdar": "بروز",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "بروز، مبرز"
+    },
+    {
+        "root": "ب ر ش",
+        "masdar": "برش",
+        "translation": "چتکبرا ہونا",
+        "mustamalat": "برش"
+    },
+    {
+        "root": "ب ر ص",
+        "masdar": "برص",
+        "translation": "سفید داغ ہونا",
+        "mustamalat": "برص، ابرص"
+    },
+    {
+        "root": "ب ر ع",
+        "masdar": "براعت",
+        "translation": "ماہر ہونا",
+        "mustamalat": "براعت"
+    },
+    {
+        "root": "ب ر ق",
+        "masdar": "برق",
+        "translation": "چمکنا",
+        "mustamalat": "برق، براق"
+    },
+    {
+        "root": "ب ر ک",
+        "masdar": "برکۃ",
+        "translation": "بڑھنا",
+        "mustamalat": "برکت، مبارک، تبرک"
+    },
+    {
+        "root": "ب ر م",
+        "masdar": "برم",
+        "translation": "مضبوط کرنا",
+        "mustamalat": "مبرم"
+    },
+    {
+        "root": "ب س ط",
+        "masdar": "بسط",
+        "translation": "پھیلانا",
+        "mustamalat": "بسط،بسیط، باسط، مبسوط، انبساط"
+    },
+    {
+        "root": "ب س ل",
+        "masdar": "بسالت",
+        "translation": "بہادر ہونا",
+        "mustamalat": "بسالت"
+    },
+    {
+        "root": "ب س م",
+        "masdar": "بسم",
+        "translation": "مسکرانا",
+        "mustamalat": "تبسم، متبسم"
+    },
+    {
+        "root": "ب ش ر",
+        "masdar": "بشر",
+        "translation": "خوش ہونا",
+        "mustamalat": "بشر، بشارت، بشری، بشیر، مبشر"
+    },
+    {
+        "root": "ب ش ش",
+        "masdar": "بش",
+        "translation": "خوش ہونا",
+        "mustamalat": "بشاشت"
+    },
+    {
+        "root": "ب ص ر",
+        "masdar": "بصر",
+        "translation": "دیکھنا",
+        "mustamalat": "بصر، بصارت، بصیرت، مبصر، تبصرہ، بصیر"
+    },
+    {
+        "root": "ب ص ل",
+        "masdar": "بصل",
+        "translation": "پیاز ہونا",
+        "mustamalat": "بصل"
+    },
+    {
+        "root": "ب ض ع",
+        "masdar": "بضع",
+        "translation": "تجارت کرنا",
+        "mustamalat": "بضاعت"
+    },
+    {
+        "root": "ب ط ر",
+        "masdar": "بطر",
+        "translation": "اترانا",
+        "mustamalat": "بطر"
+    },
+    {
+        "root": "ب ط ش",
+        "masdar": "بطش",
+        "translation": "پکڑنا",
+        "mustamalat": "بطش"
+    },
+    {
+        "root": "ب ط ل",
+        "masdar": "بطلان",
+        "translation": "ضائع ہونا",
+        "mustamalat": "باطل، بطلان، ابطال، مبطل"
+    },
+    {
+        "root": "ب ط ن",
+        "masdar": "بطن",
+        "translation": "چھپنا",
+        "mustamalat": "بطن، باطن، باطنی"
+    },
+    {
+        "root": "ب ع ث",
+        "masdar": "بعث",
+        "translation": "بھیجنا",
+        "mustamalat": "بعث، باعث، مبعوث، بعثت"
+    },
+    {
+        "root": "ب ع د",
+        "masdar": "بعد",
+        "translation": "دور ہونا",
+        "mustamalat": "بعد، بعید، ابعاد"
+    },
+    {
+        "root": "ب غ ض",
+        "masdar": "بغض",
+        "translation": "کینہ رکھنا",
+        "mustamalat": "بغض، مبغوض"
+    },
+    {
+        "root": "ب ق ع",
+        "masdar": "بقع",
+        "translation": "ٹکڑا ہونا",
+        "mustamalat": "بقعہ"
+    },
+    {
+        "root": "ب ک ر",
+        "masdar": "بکر",
+        "translation": "صبح سویرے ہونا",
+        "mustamalat": "باکرہ، بکارت، بکر"
+    },
+    {
+        "root": "ب ل د",
+        "masdar": "بلد",
+        "translation": "شہر ہونا",
+        "mustamalat": "بلد، بلدیہ، بلاد"
+    },
+    {
+        "root": "ب ل غ",
+        "masdar": "بلوغ",
+        "translation": "پہنچنا",
+        "mustamalat": "بالغ، بلیغ، ابلغ، مبلغ، تبلیغ، بلاغت، ابلاغ"
+    },
+    {
+        "root": "ب ہ ت",
+        "masdar": "بہتان",
+        "translation": "تہمت لگانا",
+        "mustamalat": "بہتان، مبہوت"
+    },
+    {
+        "root": "ب ہ ج",
+        "masdar": "بہج",
+        "translation": "خوش ہونا",
+        "mustamalat": "بہجت"
+    },
+    {
+        "root": "ب ہ ل",
+        "masdar": "بہل",
+        "translation": "لعنت کرنا",
+        "mustamalat": "مباہلہ"
+    },
+    {
+        "root": "ب ہ م",
+        "masdar": "بہم",
+        "translation": "مبہم ہونا",
+        "mustamalat": "مبہم، بہیمہ، ابہام"
+    },
+    {
+        "root": "ت ب ع",
+        "masdar": "تبع",
+        "translation": "پیچھے چلنا",
+        "mustamalat": "تابع، متبوع، اتباع، تابعدار"
+    },
+    {
+        "root": "ت ج ر",
+        "masdar": "تجارت",
+        "translation": "کاروبار کرنا",
+        "mustamalat": "تاجر، تجارت، تجار"
+    },
+    {
+        "root": "ت ح ف",
+        "masdar": "تحف",
+        "translation": "ہدیہ دینا",
+        "mustamalat": "تحفہ، تحائف"
+    },
+    {
+        "root": "ت ر ب",
+        "masdar": "ترب",
+        "translation": "مٹی ہونا",
+        "mustamalat": "تراب، تربت"
+    },
+    {
+        "root": "ت ر س",
+        "masdar": "ترس",
+        "translation": "ڈھال بنانا",
+        "mustamalat": "ترس"
+    },
+    {
+        "root": "ت ر ف",
+        "masdar": "ترف",
+        "translation": "خوش حال ہونا",
+        "mustamalat": "ترف، مترف"
+    },
+    {
+        "root": "ت ر ک",
+        "masdar": "ترک",
+        "translation": "چھوڑنا",
+        "mustamalat": "ترک، تارک، متروک، ترکہ"
+    },
+    {
+        "root": "ت ع ب",
+        "masdar": "تعب",
+        "translation": "تھکنا",
+        "mustamalat": "تعب"
+    },
+    {
+        "root": "ت ق ن",
+        "masdar": "تقن",
+        "translation": "پختہ ہونا",
+        "mustamalat": "اتقان، متقن"
+    },
+    {
+        "root": "ت ل ف",
+        "masdar": "تلف",
+        "translation": "ضائع ہونا",
+        "mustamalat": "تلف"
+    },
+    {
+        "root": "ت م م",
+        "masdar": "تمام",
+        "translation": "پورا ہونا",
+        "mustamalat": "تمام، اتمام، تتمہ، تمت، اتم، تام، تامہ"
+    },
+    {
+        "root": "ث ب ت",
+        "masdar": "ثبوت",
+        "translation": "قائم رہنا",
+        "mustamalat": "ثبت، ثبوت، ثابت، اثبات، مثبت"
+    },
+    {
+        "root": "ث ع ب",
+        "masdar": "ثعب",
+        "translation": "بہنا",
+        "mustamalat": "ثعبان"
+    },
+    {
+        "root": "ث ق ب",
+        "masdar": "ثقب",
+        "translation": "سوراخ کرنا",
+        "mustamalat": "ثاقب"
+    },
+    {
+        "root": "ث ق ف",
+        "masdar": "ثقافت",
+        "translation": "مہارت پانا",
+        "mustamalat": "ثقافت"
+    },
+    {
+        "root": "ث ق ل",
+        "masdar": "ثقل",
+        "translation": "بھاری ہونا",
+        "mustamalat": "ثقل، ثقیل، مثقال"
+    },
+    {
+        "root": "ث ل ث",
+        "masdar": "ثلث",
+        "translation": "تہائی ہونا",
+        "mustamalat": "ثالث، مثلث، ثلث، تثلیث، ثالثی"
+    },
+    {
+        "root": "ث م ر",
+        "masdar": "ثمر",
+        "translation": "پھل دینا",
+        "mustamalat": "ثمر، ثمرہ، مثمر"
+    },
+    {
+        "root": "ث م ن",
+        "masdar": "ثمن",
+        "translation": "قیمت ہونا",
+        "mustamalat": "ثمن، ثمین، ثامن"
+    },
+    {
+        "root": "ج ب ر",
+        "masdar": "جبر",
+        "translation": "زبردستی کرنا",
+        "mustamalat": "جبر، جابر، مجبور، مجبوری"
+    },
+    {
+        "root": "ج ب ل",
+        "masdar": "جبلت",
+        "translation": "فطرت ہونا",
+        "mustamalat": "جبلت، جبل، جبلی، جبال"
+    },
+    {
+        "root": "ج ب ن",
+        "masdar": "جبن",
+        "translation": "بزدل ہونا",
+        "mustamalat": "جبن"
+    },
+    {
+        "root": "ج ح د",
+        "masdar": "جحود",
+        "translation": "انکار کرنا",
+        "mustamalat": "جحود، جاحد"
+    },
+    {
+        "root": "ج ح ظ",
+        "masdar": "جحاظ",
+        "translation": "آنکھ باہر نکلنا",
+        "mustamalat": "جاحظ"
+    },
+    {
+        "root": "ج ح م",
+        "masdar": "جحیم",
+        "translation": "آگ کا بھڑکنا",
+        "mustamalat": "جحیم"
+    },
+    {
+        "root": "ج د ب",
+        "masdar": "جدب",
+        "translation": "قحط پڑنا",
+        "mustamalat": "مجدوب"
+    },
+    {
+        "root": "ج د ث",
+        "masdar": "جدث",
+        "translation": "قبر ہونا",
+        "mustamalat": "اجداث"
+    },
+    {
+        "root": "ج د د",
+        "masdar": "جدت",
+        "translation": "نیا ہونا",
+        "mustamalat": "جدید، جدت، تجدید، مجدد"
+    },
+    {
+        "root": "ج د ر",
+        "masdar": "جدار",
+        "translation": "دیوار بنانا",
+        "mustamalat": "جدار، جدری"
+    },
+    {
+        "root": "ج د ع",
+        "masdar": "جدع",
+        "translation": "ناک کان کاٹنا",
+        "mustamalat": "مجدوع"
+    },
+    {
+        "root": "ج د ف",
+        "masdar": "جدف",
+        "translation": "کفر بکنا",
+        "mustamalat": "تجدیف"
+    },
+    {
+        "root": "ج د ل",
+        "masdar": "جدل",
+        "translation": "جھگڑا کرنا",
+        "mustamalat": "جدل، مجادلہ"
+    },
+    {
+        "root": "ج د م",
+        "masdar": "جدم",
+        "translation": "کاٹنا",
+        "mustamalat": "جذام"
+    },
+    {
+        "root": "ج ذ ب",
+        "masdar": "جذب",
+        "translation": "کھینچنا",
+        "mustamalat": "جذب، جذبہ، جاذب، مجذوب"
+    },
+    {
+        "root": "ج ذ ر",
+        "masdar": "جذر",
+        "translation": "جڑ ہونا",
+        "mustamalat": "جذر"
+    },
+    {
+        "root": "ج ذ ع",
+        "masdar": "جذع",
+        "translation": "تنا ہونا",
+        "mustamalat": "جذع"
+    },
+    {
+        "root": "ج ر ب",
+        "masdar": "جرب",
+        "translation": "آزمانا",
+        "mustamalat": "تجربہ، مجرب، تجارب"
+    },
+    {
+        "root": "ج ر ح",
+        "masdar": "جرح",
+        "translation": "زخم لگانا",
+        "mustamalat": "جرح، جراح، مجروح، جراحت"
+    },
+    {
+        "root": "ج ر د",
+        "masdar": "جرد",
+        "translation": "ننگا کرنا",
+        "mustamalat": "مجرد"
+    },
+    {
+        "root": "ج ر ز",
+        "masdar": "جرز",
+        "translation": "بنجر ہونا",
+        "mustamalat": "جرز"
+    },
+    {
+        "root": "ج ر س",
+        "masdar": "جرس",
+        "translation": "آواز نکالنا",
+        "mustamalat": "جرس"
+    },
+    {
+        "root": "ج ر ع",
+        "masdar": "جرع",
+        "translation": "گھونٹ بھرنا",
+        "mustamalat": "جرعہ"
+    },
+    {
+        "root": "ج ر ف",
+        "masdar": "جرف",
+        "translation": "بہا لے جانا",
+        "mustamalat": "جرف"
+    },
+    {
+        "root": "ج ر م",
+        "masdar": "جرم",
+        "translation": "گناہ کرنا",
+        "mustamalat": "جرم، مجرم، جرائم"
+    },
+    {
+        "root": "ج ز ر",
+        "masdar": "جزر",
+        "translation": "کاٹنا",
+        "mustamalat": "جزر"
+    },
+    {
+        "root": "ج ز ع",
+        "masdar": "جزع",
+        "translation": "بے صبر ہونا",
+        "mustamalat": "جزع، فزع"
+    },
+    {
+        "root": "ج ز ف",
+        "masdar": "جزف",
+        "translation": "اندازہ لگانا",
+        "mustamalat": "گزاف"
+    },
+    {
+        "root": "ج ز ل",
+        "masdar": "جزل",
+        "translation": "زیادہ ہونا",
+        "mustamalat": "جزل"
+    },
+    {
+        "root": "ج ز م",
+        "masdar": "جزم",
+        "translation": "کاٹنا / پکا ارادہ کرنا",
+        "mustamalat": "جزم، مجزوم"
+    },
+    {
+        "root": "ج س د",
+        "masdar": "جسد",
+        "translation": "جسم ہونا",
+        "mustamalat": "جسد، تجسد، خاکی"
+    },
+    {
+        "root": "ج س س",
+        "masdar": "جس",
+        "translation": "ٹٹولنا",
+        "mustamalat": "جاسوس، تجسس"
+    },
+    {
+        "root": "ج س م",
+        "masdar": "جسم",
+        "translation": "ڈیل ڈول ہونا",
+        "mustamalat": "جسم، جسامت، مجسم، مجسمہ"
+    },
+    {
+        "root": "ج ص ص",
+        "masdar": "جص",
+        "translation": "چونا لگانا",
+        "mustamalat": "جص"
+    },
+    {
+        "root": "ج ع د",
+        "masdar": "جعد",
+        "translation": "گھنگھریالے ہونا",
+        "mustamalat": "جعد"
+    },
+    {
+        "root": "ج ع ل",
+        "masdar": "جعل",
+        "translation": "بنانا",
+        "mustamalat": "جعل، جعلی، جاعل، مجعول"
+    },
+    {
+        "root": "ج ف ف",
+        "masdar": "جف",
+        "translation": "خشک ہونا",
+        "mustamalat": "جف، مجفف"
+    },
+    {
+        "root": "ج ف ن",
+        "masdar": "جفن",
+        "translation": "ڈھانپنا",
+        "mustamalat": "جفن"
+    },
+    {
+        "root": "ج ل ب",
+        "masdar": "جلب",
+        "translation": "کھینچنا",
+        "mustamalat": "جلب، مجلب"
+    },
+    {
+        "root": "ج ل د",
+        "masdar": "جلد",
+        "translation": "کھال",
+        "mustamalat": "جلد، جلاد، مجلد، جِلد"
+    },
+    {
+        "root": "ج ل س",
+        "masdar": "جلوس",
+        "translation": "بیٹھنا",
+        "mustamalat": "جلسہ، جلوس، جلیس، مجلس"
+    },
+    {
+        "root": "ج ل ط",
+        "masdar": "جلط",
+        "translation": "خون جمنا",
+        "mustamalat": "جلطہ"
+    },
+    {
+        "root": "ج ل ف",
+        "masdar": "جلف",
+        "translation": "چھلنا",
+        "mustamalat": "جلف"
+    },
+    {
+        "root": "ج ل ل",
+        "masdar": "جلال",
+        "translation": "بڑا ہونا",
+        "mustamalat": "جلال، جلیل، مجلل، اجلال"
+    },
+    {
+        "root": "ج م د",
+        "masdar": "جمود",
+        "translation": "جم جانا",
+        "mustamalat": "جمود، جامد، منجمد"
+    },
+    {
+        "root": "ج م ر",
+        "masdar": "جمر",
+        "translation": "انگار بننا",
+        "mustamalat": "جمرہ"
+    },
+    {
+        "root": "ج م ع",
+        "masdar": "جمع",
+        "translation": "اکٹھا کرنا",
+        "mustamalat": "جمع، جامع، مجموعہ، اجتماع، مجمع"
+    },
+    {
+        "root": "ج م ل",
+        "masdar": "جمال",
+        "translation": "خوبصورت ہونا",
+        "mustamalat": "جمیل، جمال، جملہ"
+    },
+    {
+        "root": "ج م م",
+        "masdar": "جم",
+        "translation": "زیادہ ہونا",
+        "mustamalat": "جم غفیر"
+    },
+    {
+        "root": "ج ن ب",
+        "masdar": "جنب",
+        "translation": "پہلو میں ہونا",
+        "mustamalat": "جناب، اجتناب، اجنبی"
+    },
+    {
+        "root": "ج ن ح",
+        "masdar": "جنح",
+        "translation": "جھکنا",
+        "mustamalat": "جناح، جنوح"
+    },
+    {
+        "root": "ج ن س",
+        "masdar": "جنس",
+        "translation": "ہم قسم ہونا",
+        "mustamalat": "جنس، تجنیس، متجانس"
+    },
+    {
+        "root": "ج ن ن",
+        "masdar": "جنون",
+        "translation": "پاگل ہونا / چھپانا",
+        "mustamalat": "جنون، مجنون"
+    },
+    {
+        "root": "ج ہ د",
+        "masdar": "جہد",
+        "translation": "کوشش کرنا",
+        "mustamalat": "جہد، جہاد، مجاہد، جدوجہد"
+    },
+    {
+        "root": "ج ہ ر",
+        "masdar": "جہر",
+        "translation": "پکارنا",
+        "mustamalat": "جہر، جاہری، مجاہر"
+    },
+    {
+        "root": "ج ہ ز",
+        "masdar": "جہاز",
+        "translation": "تیار کرنا",
+        "mustamalat": "جہیز، تجہیز، جہاز"
+    },
+    {
+        "root": "ج ہ ل",
+        "masdar": "جہل",
+        "translation": "نادانی کرنا",
+        "mustamalat": "جہل، جاہل، جہالت، مجہول"
+    },
+    {
+        "root": "ج ہ م",
+        "masdar": "جہم",
+        "translation": "ترش رو ہونا",
+        "mustamalat": "جہم، جہیم"
+    },
+    {
+        "root": "ح ب ب",
+        "masdar": "حب",
+        "translation": "محبت کرنا",
+        "mustamalat": "حبیب، محبوب، حب"
+    },
+    {
+        "root": "ح ب ر",
+        "masdar": "حبر",
+        "translation": "خوش کرنا",
+        "mustamalat": "حبر"
+    },
+    {
+        "root": "ح ب س",
+        "masdar": "حبس",
+        "translation": "روکنا",
+        "mustamalat": "حبس، محبوس، حابس"
+    },
+    {
+        "root": "ح ب ط",
+        "masdar": "حبط",
+        "translation": "ضائع ہونا",
+        "mustamalat": "احباط"
+    },
+    {
+        "root": "ح ب ک",
+        "masdar": "حبک",
+        "translation": "مضبوط بننا",
+        "mustamalat": "حبک"
+    },
+    {
+        "root": "ح ب ل",
+        "masdar": "حبل",
+        "translation": "باندھنا",
+        "mustamalat": "حبل"
+    },
+    {
+        "root": "ح ت ک",
+        "masdar": "ہتک",
+        "translation": "پھاڑنا",
+        "mustamalat": "ہتک، ممتک"
+    },
+    {
+        "root": "ح ت م",
+        "masdar": "حتم",
+        "translation": "لازم کرنا",
+        "mustamalat": "حتمی، حتم"
+    },
+    {
+        "root": "ح ث ث",
+        "masdar": "حث",
+        "translation": "اکسانا",
+        "mustamalat": "حث"
+    },
+    {
+        "root": "ح ج ب",
+        "masdar": "حجب",
+        "translation": "چھپانا",
+        "mustamalat": "حجاب، حاجب، محجوب"
+    },
+    {
+        "root": "ح ج ج",
+        "masdar": "حج",
+        "translation": "دلیل دینا / قصد کرنا",
+        "mustamalat": "حج، حجت، احتجاج، حجاج"
+    },
+    {
+        "root": "ح ج ر",
+        "masdar": "حجر",
+        "translation": "پتھر ہونا / روکنا",
+        "mustamalat": "حجر، حجرہ، محجر"
+    },
+    {
+        "root": "ح ج ز",
+        "masdar": "حجز",
+        "translation": "روکنا",
+        "mustamalat": "حجز، حجاز"
+    },
+    {
+        "root": "ح ج م",
+        "masdar": "حجم",
+        "translation": "ناپنا",
+        "mustamalat": "حجم، حجامت"
+    },
+    {
+        "root": "ح حق ن",
+        "masdar": "حقن",
+        "translation": "روکنا",
+        "mustamalat": "حقنہ"
+    },
+    {
+        "root": "ح د ب",
+        "masdar": "حدب",
+        "translation": "ابھرنا / مہربان ہونا",
+        "mustamalat": "محدب، حدب"
+    },
+    {
+        "root": "ح د ث",
+        "masdar": "حدث",
+        "translation": "نیا ہونا",
+        "mustamalat": "حادثہ، حادث، محدث، احداث"
+    },
+    {
+        "root": "ح د د",
+        "masdar": "حد",
+        "translation": "روکنا / حد باندھنا",
+        "mustamalat": "حد، حدود، محدود، تحدید"
+    },
+    {
+        "root": "ح د ق",
+        "masdar": "حدق",
+        "translation": "گھیرنا",
+        "mustamalat": "حدقہ"
+    },
+    {
+        "root": "ح ذ ر",
+        "masdar": "حذر",
+        "translation": "بچنا",
+        "mustamalat": "حذر، تحذیر"
+    },
+    {
+        "root": "ح ذ ق",
+        "masdar": "حذق",
+        "translation": "ماہر ہونا",
+        "mustamalat": "حاذق"
+    },
+    {
+        "root": "ح ر ب",
+        "masdar": "حرب",
+        "translation": "لڑائی کرنا",
+        "mustamalat": "حرب، محراب، محارب"
+    },
+    {
+        "root": "ح ر ث",
+        "masdar": "حرث",
+        "translation": "کھیتی کرنا",
+        "mustamalat": "حارث"
+    },
+    {
+        "root": "ح ر ج",
+        "masdar": "حرج",
+        "translation": "تنگ ہونا",
+        "mustamalat": "حرج"
+    },
+    {
+        "root": "ح ر د",
+        "masdar": "حرد",
+        "translation": "ارادہ کرنا",
+        "mustamalat": "حرد"
+    },
+    {
+        "root": "ح ر ر",
+        "masdar": "حرارت",
+        "translation": "آزاد ہونا / گرم ہونا",
+        "mustamalat": "حرارت، حر، حریت، تحریر، محرک"
+    },
+    {
+        "root": "ح ر ز",
+        "masdar": "حرز",
+        "translation": "بچانا",
+        "mustamalat": "حرز"
+    },
+    {
+        "root": "ح ر س",
+        "masdar": "حرس",
+        "translation": "پہرہ دینا",
+        "mustamalat": "حارث، حراست"
+    },
+    {
+        "root": "ح ر ش",
+        "masdar": "حرش",
+        "translation": "اکسانا",
+        "mustamalat": "حراش"
+    },
+    {
+        "root": "ح ر ص",
+        "masdar": "حرص",
+        "translation": "لالچ کرنا",
+        "mustamalat": "حرص، حریص"
+    },
+    {
+        "root": "ح ر ض",
+        "masdar": "حرض",
+        "translation": "اکسانا",
+        "mustamalat": "حرض، تحریض"
+    },
+    {
+        "root": "ح ر ف",
+        "masdar": "حرف",
+        "translation": "بدلنا",
+        "mustamalat": "حرف، تحریف، محرف، حرفت"
+    },
+    {
+        "root": "ح ر ق",
+        "masdar": "حرق",
+        "translation": "جلانا",
+        "mustamalat": "حرق، محرق"
+    },
+    {
+        "root": "ح ر ک",
+        "masdar": "حرکت",
+        "translation": "ہلنا",
+        "mustamalat": "حرکت، متحرک، محرک"
+    },
+    {
+        "root": "ح ر م",
+        "masdar": "حرمت",
+        "translation": "منع ہونا",
+        "mustamalat": "حرمت، حرام، محرم، احرام، محروم"
+    },
+    {
+        "root": "ح ز م",
+        "masdar": "حزم",
+        "translation": "باندھنا",
+        "mustamalat": "حزم، حازم"
+    },
+    {
+        "root": "ح ز ن",
+        "masdar": "حزن",
+        "translation": "غمگین ہونا",
+        "mustamalat": "حزن، محزون، حزیں"
+    },
+    {
+        "root": "ح س ب",
+        "masdar": "حسبان",
+        "translation": "گننا",
+        "mustamalat": "حساب، محاسبہ، محتسب، حسب"
+    },
+    {
+        "root": "ح س د",
+        "masdar": "حسد",
+        "translation": "جلنا",
+        "mustamalat": "حسد، حاسد، محسود"
+    },
+    {
+        "root": "ح س ر",
+        "masdar": "حسرت",
+        "translation": "افسوس کرنا",
+        "mustamalat": "حسرت، حاسر"
+    },
+    {
+        "root": "ح س س",
+        "masdar": "حس",
+        "translation": "محسوس کرنا",
+        "mustamalat": "حس، حساس، احساس، محسوس"
+    },
+    {
+        "root": "ح س ن",
+        "masdar": "حسن",
+        "translation": "خوبصورت ہونا",
+        "mustamalat": "حسن، حسین، احسان، محسن، تحسین"
+    },
+    {
+        "root": "ح ش د",
+        "masdar": "حشد",
+        "translation": "جمع کرنا",
+        "mustamalat": "حشد"
+    },
+    {
+        "root": "ح ش ر",
+        "masdar": "حشر",
+        "translation": "اکٹھا کرنا",
+        "mustamalat": "حشر، محشر"
+    },
+    {
+        "root": "ح ش ش",
+        "masdar": "حش",
+        "translation": "گھاس کاٹنا",
+        "mustamalat": "حشیش"
+    },
+    {
+        "root": "ح ش م",
+        "masdar": "حشمت",
+        "translation": "شرمندہ ہونا یا رعب رکھنا",
+        "mustamalat": "حشمت، محتشم"
+    },
+    {
+        "root": "ح ص ب",
+        "masdar": "حصب",
+        "translation": "کنکر مارنا",
+        "mustamalat": "حصبہ"
+    },
+    {
+        "root": "ح ص د",
+        "masdar": "حصد",
+        "translation": "کاٹنا",
+        "mustamalat": "حصد، حصاد"
+    },
+    {
+        "root": "ح ص ر",
+        "masdar": "حصر",
+        "translation": "گھیرنا",
+        "mustamalat": "حصار، محصور، انحصار"
+    },
+    {
+        "root": "ح ص ص",
+        "masdar": "حصہ",
+        "translation": "بانٹنا",
+        "mustamalat": "حسہ، حصص"
+    },
+    {
+        "root": "ح ص ل",
+        "masdar": "حصول",
+        "translation": "پانا",
+        "mustamalat": "حاصل، حصول، محصول، تحصیل"
+    },
+    {
+        "root": "ح ص ن",
+        "masdar": "حصن",
+        "translation": "قلعہ بند ہونا",
+        "mustamalat": "حصن، حصار، محصن"
+    },
+    {
+        "root": "ح ض ر",
+        "masdar": "حضور",
+        "translation": "حاضر ہونا",
+        "mustamalat": "حاضر، حضور، حضوری، محضر"
+    },
+    {
+        "root": "ح ض ن",
+        "masdar": "حضن",
+        "translation": "گود میں لینا",
+        "mustamalat": "حضانت، محتضن"
+    },
+    {
+        "root": "ح ط ب",
+        "masdar": "حطب",
+        "translation": "لکڑی جمع کرنا",
+        "mustamalat": "حطب"
+    },
+    {
+        "root": "ح ط م",
+        "masdar": "حطم",
+        "translation": "توڑنا",
+        "mustamalat": "حطم، حطمہ"
+    },
+    {
+        "root": "ح ظ ظ",
+        "masdar": "حظ",
+        "translation": "حصہ پانا / خوش ہونا",
+        "mustamalat": "حظ، محظوظ"
+    },
+    {
+        "root": "ح ف ر",
+        "masdar": "حفر",
+        "translation": "کھودنا",
+        "mustamalat": "حفار"
+    },
+    {
+        "root": "ح ف ظ",
+        "masdar": "حفظ",
+        "translation": "حفاظت کرنا",
+        "mustamalat": "حفظ، حافظ، محافظ، محفوظ، حفاظت"
+    },
+    {
+        "root": "ح ف ف",
+        "masdar": "حف",
+        "translation": "گھیرنا",
+        "mustamalat": "حف"
+    },
+    {
+        "root": "ح ف ل",
+        "masdar": "حفل",
+        "translation": "جمع ہونا",
+        "mustamalat": "حفل، محفل"
+    },
+    {
+        "root": "ح ف ن",
+        "masdar": "حفن",
+        "translation": "لب بھرنا",
+        "mustamalat": "حفنہ"
+    },
+    {
+        "root": "ح ق ب",
+        "masdar": "حقب",
+        "translation": "دور گزرنا",
+        "mustamalat": "حقبہ"
+    },
+    {
+        "root": "ح ق د",
+        "masdar": "حقد",
+        "translation": "کینہ رکھنا",
+        "mustamalat": "حقد، حقود"
+    },
+    {
+        "root": "ح ق ر",
+        "masdar": "حقارت",
+        "translation": "ذلیل ہونا",
+        "mustamalat": "حقیر، حقارت، محقر"
+    },
+    {
+        "root": "ح ق ق",
+        "masdar": "حق",
+        "translation": "ثابت ہونا",
+        "mustamalat": "حق، حقیقت، محقق، استحقاق"
+    },
+    {
+        "root": "ح ق ن",
+        "masdar": "حقن",
+        "translation": "روکنا",
+        "mustamalat": "حقنہ"
+    },
+    {
+        "root": "ح ک م",
+        "masdar": "حکم",
+        "translation": "فیصلہ کرنا",
+        "mustamalat": "حکم، حاکم، محکوم، حکمت، محکم، حکیم"
+    },
+    {
+        "root": "ح ل ب",
+        "masdar": "حلب",
+        "translation": "دوہنا",
+        "mustamalat": "حلب"
+    },
+    {
+        "root": "ح ل ف",
+        "masdar": "حلف",
+        "translation": "قسم کھانا",
+        "mustamalat": "حلف، حلیف، حلفیہ"
+    },
+    {
+        "root": "ح ل ق",
+        "masdar": "حلق",
+        "translation": "بال مونڈنا",
+        "mustamalat": "حلق، حجام، حلقہ، محلوق"
+    },
+    {
+        "root": "ح ل ل",
+        "masdar": "حل",
+        "translation": "کھولنا",
+        "mustamalat": "حل، حلال، محل، تلیل"
+    },
+    {
+        "root": "ح ل م",
+        "masdar": "حلم",
+        "translation": "بردباری کرنا",
+        "mustamalat": "حلم، حلیم"
+    },
+    {
+        "root": "ح م د",
+        "masdar": "حمد",
+        "translation": "تعریف کرنا",
+        "mustamalat": "حمد، حامد، محمود، احمد"
+    },
+    {
+        "root": "ح م س",
+        "masdar": "حماس",
+        "translation": "بہادر ہونا",
+        "mustamalat": "حماس، حماسی"
+    },
+    {
+        "root": "ح م ق",
+        "masdar": "حماقت",
+        "translation": "بیوقوف ہونا",
+        "mustamalat": "احمق، حماقت"
+    },
+    {
+        "root": "ح م ل",
+        "masdar": "حمل",
+        "translation": "اٹھانا",
+        "mustamalat": "حمل، حامل، محمول، حمال"
+    },
+    {
+        "root": "ح ن ث",
+        "masdar": "حنث",
+        "translation": "قسم توڑنا",
+        "mustamalat": "حانث"
+    },
+    {
+        "root": "ح ن ط",
+        "masdar": "حنط",
+        "translation": "ممی بنانا",
+        "mustamalat": "حنوط"
+    },
+    {
+        "root": "ح ن ف",
+        "masdar": "حنف",
+        "translation": "سیدھا ہونا",
+        "mustamalat": "حنیف، حنفی"
+    },
+    {
+        "root": "ح ن ک",
+        "masdar": "حنک",
+        "translation": "تجربہ کار ہونا",
+        "mustamalat": "محنک"
+    },
+    {
+        "root": "ح ن ن",
+        "masdar": "حنان",
+        "translation": "مہربان ہونا",
+        "mustamalat": "حنان"
+    },
+    {
+        "root": "خ ب ث",
+        "masdar": "خبث",
+        "translation": "برا ہونا",
+        "mustamalat": "خبیث، خبائث"
+    },
+    {
+        "root": "خ ب ر",
+        "masdar": "خبر",
+        "translation": "جاننا",
+        "mustamalat": "خبر، مخبر، اخبار، خبیر"
+    },
+    {
+        "root": "خ ب ز",
+        "masdar": "خبز",
+        "translation": "روٹی پکانا",
+        "mustamalat": "خباز"
+    },
+    {
+        "root": "خ ب ط",
+        "masdar": "خبط",
+        "translation": "پاگل پن ہونا",
+        "mustamalat": "خبط، مخبوط، خبطی"
+    },
+    {
+        "root": "خ ب ل",
+        "masdar": "خبل",
+        "translation": "پاگل ہونا",
+        "mustamalat": "خبط"
+    },
+    {
+        "root": "خ ت م",
+        "masdar": "ختم",
+        "translation": "پورا کرنا",
+        "mustamalat": "ختم، خاتمہ، مختوم، خاتم"
+    },
+    {
+        "root": "خ ج ل",
+        "masdar": "خجل",
+        "translation": "شرمندہ ہونا",
+        "mustamalat": "خجل، خجالت"
+    },
+    {
+        "root": "خ د ر",
+        "masdar": "خدر",
+        "translation": "پردہ نشین ہونا",
+        "mustamalat": "خدر، مخدور"
+    },
+    {
+        "root": "خ د ش",
+        "masdar": "خدش",
+        "translation": "خراش لگانا",
+        "mustamalat": "خدشہ، خراش"
+    },
+    {
+        "root": "خ د ع",
+        "masdar": "خدع",
+        "translation": "دھوکا دینا",
+        "mustamalat": "خدع، مخدوع"
+    },
+    {
+        "root": "خ د ل",
+        "masdar": "خدل",
+        "translation": "پست ہونا",
+        "mustamalat": "خدل"
+    },
+    {
+        "root": "خ د م",
+        "masdar": "خدمت",
+        "translation": "کام کرنا",
+        "mustamalat": "خدمت، خادم، مخدوم"
+    },
+    {
+        "root": "خ ذ ل",
+        "masdar": "خذل",
+        "translation": "بے یار و مددگار چھوڑنا",
+        "mustamalat": "خذلان، مخذول"
+    },
+    {
+        "root": "خ ر ب",
+        "masdar": "خرب",
+        "translation": "اجاڑنا",
+        "mustamalat": "خراب، تخریب"
+    },
+    {
+        "root": "خ ر ج",
+        "masdar": "خروج",
+        "translation": "نکلنا",
+        "mustamalat": "خارج، خروج، اخراج، مخرج"
+    },
+    {
+        "root": "خ ر ز",
+        "masdar": "خرز",
+        "translation": "پرونا",
+        "mustamalat": "خرز"
+    },
+    {
+        "root": "خ ر س",
+        "masdar": "خرس",
+        "translation": "گونگا ہونا",
+        "mustamalat": "اخرس"
+    },
+    {
+        "root": "خ ر ص",
+        "masdar": "خرص",
+        "translation": "اٹکل لگانا",
+        "mustamalat": "تخرصات"
+    },
+    {
+        "root": "خ ر ط",
+        "masdar": "خرط",
+        "translation": "چھیلنا یا تراشنا",
+        "mustamalat": "خراط، مخروط"
+    },
+    {
+        "root": "خ ر ف",
+        "masdar": "خرف",
+        "translation": "پھل توڑنا / سٹھیانا",
+        "mustamalat": "خرافات"
+    },
+    {
+        "root": "خ ر ق",
+        "masdar": "خرق",
+        "translation": "پھاڑنا",
+        "mustamalat": "خرق، خارق"
+    },
+    {
+        "root": "خ ر م",
+        "masdar": "خرم",
+        "translation": "سوراخ کرنا",
+        "mustamalat": "مخرم"
+    },
+    {
+        "root": "خ ز ل",
+        "masdar": "خزل",
+        "translation": "کاٹنا",
+        "mustamalat": "خزل"
+    },
+    {
+        "root": "خ ز ن",
+        "masdar": "خزن",
+        "translation": "جمع کرنا",
+        "mustamalat": "خزان، خزانہ، مخزن"
+    },
+    {
+        "root": "خ س ر",
+        "masdar": "خسر",
+        "translation": "گھاٹا اٹھانا",
+        "mustamalat": "خسارہ، خسیر"
+    },
+    {
+        "root": "خ س ف",
+        "masdar": "خسف",
+        "translation": "دھنسنا",
+        "mustamalat": "خسوف"
+    },
+    {
+        "root": "خ ش ب",
+        "masdar": "خشب",
+        "translation": "لکڑی ہونا",
+        "mustamalat": "خشب"
+    },
+    {
+        "root": "خ ش ع",
+        "masdar": "خشوع",
+        "translation": "عاجزی کرنا",
+        "mustamalat": "خشوع، خاشع"
+    },
+    {
+        "root": "خ ش ن",
+        "masdar": "خشن",
+        "translation": "کھردرا ہونا",
+        "mustamalat": "خشن"
+    },
+    {
+        "root": "خ ص ص",
+        "masdar": "خصوص",
+        "translation": "خاص ہونا",
+        "mustamalat": "خاص، مخصوص، خصوصیت، اختصاص"
+    },
+    {
+        "root": "خ ص م",
+        "masdar": "خصم",
+        "translation": "جھگڑنا",
+        "mustamalat": "خصومت، مخاصمت"
+    },
+    {
+        "root": "خ ض ب",
+        "masdar": "خضب",
+        "translation": "رنگنا",
+        "mustamalat": "خضاب"
+    },
+    {
+        "root": "خ ض ع",
+        "masdar": "خضوع",
+        "translation": "عاجزی کرنا",
+        "mustamalat": "خضوع"
+    },
+    {
+        "root": "خ ط ب",
+        "masdar": "خطب",
+        "translation": "خطاب کرنا",
+        "mustamalat": "خطاب، خطبہ، خطیب، مخاطب"
+    },
+    {
+        "root": "خ ط ر",
+        "masdar": "خطر",
+        "translation": "ڈرنا",
+        "mustamalat": "خطرہ، خطیر، مخاطرہ"
+    },
+    {
+        "root": "خ ط ط",
+        "masdar": "خط",
+        "translation": "لکیر کھینچنا",
+        "mustamalat": "خط، خطوط، خطاط، مخطط"
+    },
+    {
+        "root": "خ ط ف",
+        "masdar": "خطف",
+        "translation": "اچک لینا",
+        "mustamalat": "خطف"
+    },
+    {
+        "root": "خ ف ش",
+        "masdar": "خفش",
+        "translation": "چوندھیا جانا",
+        "mustamalat": "خفاش"
+    },
+    {
+        "root": "خ ف ض",
+        "masdar": "خفض",
+        "translation": "پست کرنا",
+        "mustamalat": "خفض، مخفوض"
+    },
+    {
+        "root": "خ ف ف",
+        "masdar": "خفت",
+        "translation": "ہلکا ہونا",
+        "mustamalat": "خفیف، خفت"
+    },
+    {
+        "root": "خ ف ق",
+        "masdar": "خفقان",
+        "translation": "دل دھڑکنا",
+        "mustamalat": "خفقان"
+    },
+    {
+        "root": "خ ل د",
+        "masdar": "خلد",
+        "translation": "ہمیشہ رہنا",
+        "mustamalat": "خالد، خلد"
+    },
+    {
+        "root": "خ ل ص",
+        "masdar": "خلوص",
+        "translation": "خالص ہونا",
+        "mustamalat": "خالص، خلوص، مخلص، اخلاص"
+    },
+    {
+        "root": "خ ل ط",
+        "masdar": "خلط",
+        "translation": "ملانا",
+        "mustamalat": "خلط، مخلوط، اخلاط"
+    },
+    {
+        "root": "خ ل ع",
+        "masdar": "خلع",
+        "translation": "اتارنا",
+        "mustamalat": "خلع، مخلوع"
+    },
+    {
+        "root": "خ ل ف",
+        "masdar": "خلف",
+        "translation": "خلاف کرنا",
+        "mustamalat": "خلاف، خلیفہ، اختلاف، مخالفت"
+    },
+    {
+        "root": "خ ل ق",
+        "masdar": "خلق",
+        "translation": "پیدا کرنا",
+        "mustamalat": "خلق، خالق، مخلوق، اخلاق، خلقت"
+    },
+    {
+        "root": "خ ل ل",
+        "masdar": "خلل",
+        "translation": "بیچ میں ہونا",
+        "mustamalat": "خلل، خلال، تخلل"
+    },
+    {
+        "root": "خ م د",
+        "masdar": "خمود",
+        "translation": "بجھ جانا",
+        "mustamalat": "خمود، خامد"
+    },
+    {
+        "root": "خ م ر",
+        "masdar": "خمر",
+        "translation": "چھپانا",
+        "mustamalat": "خمر، خمیر، مخمور"
+    },
+    {
+        "root": "خ م س",
+        "masdar": "خمس",
+        "translation": "پانچواں حصہ ہونا",
+        "mustamalat": "خمس، مخمس"
+    },
+    {
+        "root": "خ م ل",
+        "masdar": "خمل",
+        "translation": "گمنام ہونا",
+        "mustamalat": "خمل"
+    },
+    {
+        "root": "خ م ن",
+        "masdar": "خمن",
+        "translation": "اندازہ لگانا",
+        "mustamalat": "تخمینہ"
+    },
+    {
+        "root": "خ ن ق",
+        "masdar": "خنق",
+        "translation": "گلا گھونٹنا",
+        "mustamalat": "خناق، مخنق"
+    },
+    {
+        "root": "د ب ب",
+        "masdar": "دب",
+        "translation": "رینگنا",
+        "mustamalat": "دبابہ"
+    },
+    {
+        "root": "د ب ر",
+        "masdar": "دبر",
+        "translation": "پیچھے ہونا",
+        "mustamalat": "دبر، تدبیر، مدبر"
+    },
+    {
+        "root": "د ب غ",
+        "masdar": "دباغ",
+        "translation": "کھال رنگنا",
+        "mustamalat": "دباغ"
+    },
+    {
+        "root": "د ح ر",
+        "masdar": "دحور",
+        "translation": "دھتکارنا",
+        "mustamalat": "دحور، مدحور"
+    },
+    {
+        "root": "د ح ض",
+        "masdar": "دحض",
+        "translation": "پھسلنا / غلط ثابت کرنا",
+        "mustamalat": "دحض"
+    },
+    {
+        "root": "د ح م",
+        "masdar": "دحم",
+        "translation": "دھکا دینا",
+        "mustamalat": "دحم"
+    },
+    {
+        "root": "د خ ل",
+        "masdar": "دخول",
+        "translation": "اندر جانا",
+        "mustamalat": "داخل، دخول، داخلہ، مداخلت"
+    },
+    {
+        "root": "د ر ب",
+        "masdar": "درب",
+        "translation": "عادی ہونا",
+        "mustamalat": "درب، مدرب"
+    },
+    {
+        "root": "د ر ج",
+        "masdar": "درج",
+        "translation": "لکھنا",
+        "mustamalat": "درج، درجہ، تدریج، مندرجہ"
+    },
+    {
+        "root": "د ر س",
+        "masdar": "درس",
+        "translation": "پڑھنا",
+        "mustamalat": "درس، مدرسہ، مدرس، تدریس"
+    },
+    {
+        "root": "د ر ک",
+        "masdar": "درک",
+        "translation": "سمجھنا",
+        "mustamalat": "درک، ادراک، تدارک، مدرک"
+    },
+    {
+        "root": "د ر م",
+        "masdar": "درم",
+        "translation": "پوشیدہ ہونا",
+        "mustamalat": "درم"
+    },
+    {
+        "root": "د س س",
+        "masdar": "دس",
+        "translation": "چھپانا",
+        "mustamalat": "دسیسہ"
+    },
+    {
+        "root": "د ع س",
+        "masdar": "دعس",
+        "translation": "روندنا",
+        "mustamalat": "مدعس"
+    },
+    {
+        "root": "د ع ع",
+        "masdar": "د ع",
+        "translation": "دھکا دینا",
+        "mustamalat": "د ع"
+    },
+    {
+        "root": "د ع م",
+        "masdar": "دعم",
+        "translation": "سہارا دینا",
+        "mustamalat": "دعم"
+    },
+    {
+        "root": "د غ ل",
+        "masdar": "دغل",
+        "translation": "دھوکا دینا",
+        "mustamalat": "دغابازی"
+    },
+    {
+        "root": "د ف ع",
+        "masdar": "دفع",
+        "translation": "دور کرنا",
+        "mustamalat": "دفع، دفاع، مدافع، دفعہ"
+    },
+    {
+        "root": "د ف ق",
+        "masdar": "دفق",
+        "translation": "تیزی سے بہنا",
+        "mustamalat": "دفق"
+    },
+    {
+        "root": "د ف ن",
+        "masdar": "دفن",
+        "translation": "گاڑنا",
+        "mustamalat": "دفن، مدفون، تدفین"
+    },
+    {
+        "root": "د ق ق",
+        "masdar": "دقت",
+        "translation": "باریک ہونا",
+        "mustamalat": "دقیق، دقت، دقایق"
+    },
+    {
+        "root": "د ل ک",
+        "masdar": "دلک",
+        "translation": "ملنا / مالش کرنا",
+        "mustamalat": "دالک"
+    },
+    {
+        "root": "د ل ل",
+        "masdar": "دلالت",
+        "translation": "راہ دکھانا",
+        "mustamalat": "دلیل، دلالت، مدلول، استدلال"
+    },
+    {
+        "root": "د م س",
+        "masdar": "دمس",
+        "translation": "چھپانا",
+        "mustamalat": "دمیس"
+    },
+    {
+        "root": "د م غ",
+        "masdar": "دماغ",
+        "translation": "دماغ پر مارنا",
+        "mustamalat": "دماغ"
+    },
+    {
+        "root": "د م م",
+        "masdar": "دم",
+        "translation": "برائی کرنا",
+        "mustamalat": "مذموم"
+    },
+    {
+        "root": "د ن س",
+        "masdar": "دنس",
+        "translation": "آلودہ ہونا",
+        "mustamalat": "دنس"
+    },
+    {
+        "root": "د ہ ر",
+        "masdar": "دہر",
+        "translation": "زمانہ گزرنا",
+        "mustamalat": "دہر، دہریہ"
+    },
+    {
+        "root": "د ہ ش",
+        "masdar": "دہشت",
+        "translation": "حیران ہونا",
+        "mustamalat": "دہشت، مدہوش"
+    },
+    {
+        "root": "ذ ب ح",
+        "masdar": "ذبح",
+        "translation": "ذبح کرنا",
+        "mustamalat": "ذبح، مذبح"
+    },
+    {
+        "root": "ذ ب ل",
+        "masdar": "ذبل",
+        "translation": "مرجھانا",
+        "mustamalat": "ذبل"
+    },
+    {
+        "root": "ذ ر ر",
+        "masdar": "ذر",
+        "translation": "بکھیرنا",
+        "mustamalat": "ذرہ، ذرات"
+    },
+    {
+        "root": "ذ ر ع",
+        "masdar": "ذراع",
+        "translation": "ناپنا",
+        "mustamalat": "ذراع"
+    },
+    {
+        "root": "ذ ع ر",
+        "masdar": "ذعر",
+        "translation": "ڈرنا",
+        "mustamalat": "ذعر"
+    },
+    {
+        "root": "ذ ق ن",
+        "masdar": "ذقن",
+        "translation": "ٹھوڑی ہونا",
+        "mustamalat": "ذقن"
+    },
+    {
+        "root": "ذ ک ر",
+        "masdar": "ذکر",
+        "translation": "یاد کرنا",
+        "mustamalat": "ذکر، ذاکر، مذکور، تذکرہ"
+    },
+    {
+        "root": "ذ ل ل",
+        "masdar": "ذلت",
+        "translation": "خوار ہونا",
+        "mustamalat": "ذلت، ذلیل، تذلیل"
+    },
+    {
+        "root": "ذ م م",
+        "masdar": "ذم",
+        "translation": "برائی کرنا",
+        "mustamalat": "مذمت، ذمہ، ذمی"
+    },
+    {
+        "root": "ذ ہ ب",
+        "masdar": "ذہاب",
+        "translation": "جانا",
+        "mustamalat": "مذہب"
+    },
+    {
+        "root": "ذ ہ ل",
+        "masdar": "ذہل",
+        "translation": "بھولنا",
+        "mustamalat": "ذہول"
+    },
+    {
+        "root": "ذ ہ ن",
+        "masdar": "ذہن",
+        "translation": "سمجھنا",
+        "mustamalat": "ذہن، ذہین، ذہنی"
+    },
+    {
+        "root": "ر ب ب",
+        "masdar": "رب",
+        "translation": "پالنا",
+        "mustamalat": "رب، ارباب، ربوبیت"
+    },
+    {
+        "root": "ر ب ح",
+        "masdar": "ربح",
+        "translation": "نفع پانا",
+        "mustamalat": "ربح"
+    },
+    {
+        "root": "ر ب ط",
+        "masdar": "ربط",
+        "translation": "جوڑنا",
+        "mustamalat": "ربط، رابطہ، مربوط"
+    },
+    {
+        "root": "ر ب ع",
+        "masdar": "ربع",
+        "translation": "چوتھائی ہونا",
+        "mustamalat": "ربع، مربع"
+    },
+    {
+        "root": "ر ت ب",
+        "masdar": "رتب",
+        "translation": "ترتیب دینا",
+        "mustamalat": "رتبہ، ترتیب"
+    },
+    {
+        "root": "ر ت ج",
+        "masdar": "رتج",
+        "translation": "بند کرنا",
+        "mustamalat": "رتاج"
+    },
+    {
+        "root": "ر ت ع",
+        "masdar": "رتع",
+        "translation": "عیش کرنا",
+        "mustamalat": "رتع"
+    },
+    {
+        "root": "ر ت ق",
+        "masdar": "رتق",
+        "translation": "بند کرنا یا جوڑنا",
+        "mustamalat": "رتق و فتق"
+    },
+    {
+        "root": "ر ت ل",
+        "masdar": "رتل",
+        "translation": "ٹھہر کر پڑھنا",
+        "mustamalat": "ترتیل"
+    },
+    {
+        "root": "ر ج ح",
+        "masdar": "رجح",
+        "translation": "بڑھ جانا",
+        "mustamalat": "راجح، ترجیح"
+    },
+    {
+        "root": "ر ج ع",
+        "masdar": "رجوع",
+        "translation": "لوٹنا",
+        "mustamalat": "رجوع، مرجع، مراجعت"
+    },
+    {
+        "root": "ر ج ف",
+        "masdar": "رجف",
+        "translation": "کانپنا",
+        "mustamalat": "رجفہ"
+    },
+    {
+        "root": "ر ج ل",
+        "masdar": "رجل",
+        "translation": "پیدل چلنا",
+        "mustamalat": "رجل، رجال"
+    },
+    {
+        "root": "ر ج م",
+        "masdar": "رجم",
+        "translation": "پتھر مارنا",
+        "mustamalat": "رجم، مرجوم"
+    },
+    {
+        "root": "ر ح ب",
+        "masdar": "رحب",
+        "translation": "کشادہ ہونا",
+        "mustamalat": "رحب، مرحبا"
+    },
+    {
+        "root": "ر ح ل",
+        "masdar": "رحلت",
+        "translation": "کوچ کرنا",
+        "mustamalat": "رحلت، مرحلہ، رحال"
+    },
+    {
+        "root": "ر ح م",
+        "masdar": "رحم",
+        "translation": "ترس کھانا",
+        "mustamalat": "رحم، رحیم، رحمان، مرحوم، مرحمت"
+    },
+    {
+        "root": "ر خ ص",
+        "masdar": "رخصت",
+        "translation": "اجازت دینا",
+        "mustamalat": "رخصت، مرخص"
+    },
+    {
+        "root": "ر د د",
+        "masdar": "رد",
+        "translation": "لوٹانا",
+        "mustamalat": "رد، مردود، تردید"
+    },
+    {
+        "root": "ر د ف",
+        "masdar": "ردف",
+        "translation": "پیچھے آنا",
+        "mustamalat": "ردیف، ترادف، مترادف"
+    },
+    {
+        "root": "ر د م",
+        "masdar": "ردم",
+        "translation": "بھر دینا / بند کرنا",
+        "mustamalat": "ردم"
+    },
+    {
+        "root": "ر ذ ل",
+        "masdar": "رذل",
+        "translation": "کمینہ ہونا",
+        "mustamalat": "رذیل، ارذل"
+    },
+    {
+        "root": "ر ز ق",
+        "masdar": "رزق",
+        "translation": "روزی دینا",
+        "mustamalat": "رزق، رازق، مرزوق"
+    },
+    {
+        "root": "ر ز ن",
+        "masdar": "رزن",
+        "translation": "بھاری ہونا",
+        "mustamalat": "رزین"
+    },
+    {
+        "root": "ر س ب",
+        "masdar": "رسوب",
+        "translation": "تہہ میں بیٹھنا",
+        "mustamalat": "رسوب"
+    },
+    {
+        "root": "ر س خ",
+        "masdar": "رسوخ",
+        "translation": "جم جانا",
+        "mustamalat": "راسخ، رسوخ"
+    },
+    {
+        "root": "ر س ل",
+        "masdar": "رسالت",
+        "translation": "پیغام بھیجنا",
+        "mustamalat": "رسالت، رسول، مرسل، ترسیل"
+    },
+    {
+        "root": "ر س م",
+        "masdar": "رسم",
+        "translation": "نشان بنانا",
+        "mustamalat": "رسم، رسوم، مراسم، مرسوم"
+    },
+    {
+        "root": "ر ش ح",
+        "masdar": "رشح",
+        "translation": "رسنا",
+        "mustamalat": "رشحات، مترشح"
+    },
+    {
+        "root": "ر ش د",
+        "masdar": "رشد",
+        "translation": "سیدھی راہ پانا",
+        "mustamalat": "رشد، راشد، مرشد، ارشاد"
+    },
+    {
+        "root": "ر ش ق",
+        "masdar": "رشق",
+        "translation": "تیر مارنا",
+        "mustamalat": "رشق"
+    },
+    {
+        "root": "ر ص د",
+        "masdar": "رصد",
+        "translation": "دیکھنا",
+        "mustamalat": "رصد، مرصد، رصدگاہ"
+    },
+    {
+        "root": "ر ض خ",
+        "masdar": "رضخ",
+        "translation": "توڑنا / مان لینا",
+        "mustamalat": "رضخ"
+    },
+    {
+        "root": "ر ض ع",
+        "masdar": "رضاع",
+        "translation": "دودھ پینا",
+        "mustamalat": "رضاع، مرضوع"
+    },
+    {
+        "root": "ر ط ب",
+        "masdar": "رطب",
+        "translation": "گیلا ہونا",
+        "mustamalat": "رطب، رطوبت"
+    },
+    {
+        "root": "ر ع ب",
+        "masdar": "رعب",
+        "translation": "ڈرنا",
+        "mustamalat": "رعب، مرعوب"
+    },
+    {
+        "root": "ر ع د",
+        "masdar": "رعد",
+        "translation": "گرجنا",
+        "mustamalat": "رعد"
+    },
+    {
+        "root": "ر ع ش",
+        "masdar": "رعش",
+        "translation": "تھرکنا",
+        "mustamalat": "رعشہ"
+    },
+    {
+        "root": "ر غ ب",
+        "masdar": "رغبت",
+        "translation": "شوق رکھنا",
+        "mustamalat": "رغبت، راغب، مرغوب"
+    },
+    {
+        "root": "ر ف ت",
+        "masdar": "رفت",
+        "translation": "توڑنا",
+        "mustamalat": "رفت"
+    },
+    {
+        "root": "ر ف د",
+        "masdar": "رفد",
+        "translation": "مدد کرنا",
+        "mustamalat": "رفد"
+    },
+    {
+        "root": "ر ف س",
+        "masdar": "رفس",
+        "translation": "ٹھوکر مارنا",
+        "mustamalat": "رفس"
+    },
+    {
+        "root": "ر ف ض",
+        "masdar": "رفض",
+        "translation": "انکار کرنا",
+        "mustamalat": "رفض، رافضی، مرفوض"
+    },
+    {
+        "root": "ر ف ع",
+        "masdar": "رفع",
+        "translation": "بلند کرنا",
+        "mustamalat": "رفع، رافع، مرفوع، ترفع"
+    },
+    {
+        "root": "ر ف ق",
+        "masdar": "رفق",
+        "translation": "نرمی کرنا",
+        "mustamalat": "رفیق، رفاقت، رفق، مرفع"
+    },
+    {
+        "root": "ر ق ب",
+        "masdar": "رقوب",
+        "translation": "انتظار کرنا",
+        "mustamalat": "رقیب، مراقبہ، ترقب"
+    },
+    {
+        "root": "ر ق د",
+        "masdar": "رقود",
+        "translation": "سونا",
+        "mustamalat": "رقود، راقد"
+    },
+    {
+        "root": "ر ق ص",
+        "masdar": "رقص",
+        "translation": "ناچنا",
+        "mustamalat": "رقص، رقاص، مرقص"
+    },
+    {
+        "root": "ر ق ع",
+        "masdar": "رقع",
+        "translation": "پیوند لگانا",
+        "mustamalat": "رقعہ، مرقع"
+    },
+    {
+        "root": "ر ق ق",
+        "masdar": "رقت",
+        "translation": "باریک یا نرم ہونا",
+        "mustamalat": "رقیق، رقت"
+    },
+    {
+        "root": "ر ق م",
+        "masdar": "رقم",
+        "translation": "لکھنا",
+        "mustamalat": "رقم، مرقوم، ارقام، ترقیم"
+    },
+    {
+        "root": "ر ک ب",
+        "masdar": "رکوب",
+        "translation": "سوار ہونا",
+        "mustamalat": "راکب، مرکب، سواری"
+    },
+    {
+        "root": "ر ک د",
+        "masdar": "رکود",
+        "translation": "ٹھہرنا",
+        "mustamalat": "رکود، راکد"
+    },
+    {
+        "root": "ر ک ز",
+        "masdar": "رکز",
+        "translation": "گاڑنا",
+        "mustamalat": "مرکز، مرکوز، تمرکز"
+    },
+    {
+        "root": "ر ک ض",
+        "masdar": "رکض",
+        "translation": "دوڑنا",
+        "mustamalat": "رکض"
+    },
+    {
+        "root": "ر ک ع",
+        "masdar": "رکوع",
+        "translation": "جھکنا",
+        "mustamalat": "رکوع، راکع"
+    },
+    {
+        "root": "ر ک م",
+        "masdar": "رکم",
+        "translation": "تہ بہ تہ کرنا",
+        "mustamalat": "رکم، تراکم"
+    },
+    {
+        "root": "ر ک ن",
+        "masdar": "رکن",
+        "translation": "جھکنا / سہارا لینا",
+        "mustamalat": "رکن، ارکان، مرتکن"
+    },
+    {
+        "root": "ر م ز",
+        "masdar": "رمز",
+        "translation": "اشارہ کرنا",
+        "mustamalat": "رمز، رموز، مرموز"
+    },
+    {
+        "root": "ر م ل",
+        "masdar": "رمل",
+        "translation": "ریت ہونا",
+        "mustamalat": "رمل، رمال"
+    },
+    {
+        "root": "ر م م",
+        "masdar": "رم",
+        "translation": "بوسیدہ ہونا",
+        "mustamalat": "رمیم"
+    },
+    {
+        "root": "ر ہ ب",
+        "masdar": "رہبت",
+        "translation": "ڈرنا",
+        "mustamalat": "رہبت، راہب، رہبانیت"
+    },
+    {
+        "root": "ر ہ ن",
+        "masdar": "رہن",
+        "translation": "گروی رکھنا",
+        "mustamalat": "رہن، مرہون، رہین"
+    },
+    {
+        "root": "ز ب ر",
+        "masdar": "زبر",
+        "translation": "لکھنا",
+        "mustamalat": "زبر، زبور"
+    },
+    {
+        "root": "ز ب ن",
+        "masdar": "زبن",
+        "translation": "دھکا دینا",
+        "mustamalat": "زبون"
+    },
+    {
+        "root": "ز ج ج",
+        "masdar": "زجاج",
+        "translation": "شیشہ ہونا",
+        "mustamalat": "زجاج، زجاجی"
+    },
+    {
+        "root": "ز ج ر",
+        "masdar": "زجر",
+        "translation": "ڈانٹنا",
+        "mustamalat": "زجر، زاجر، مزدجر"
+    },
+    {
+        "root": "ز ح ف",
+        "masdar": "زحف",
+        "translation": "رینگنا",
+        "mustamalat": "زحف"
+    },
+    {
+        "root": "ز ح م",
+        "masdar": "زحم",
+        "translation": "تنگ کرنا",
+        "mustamalat": "زحمت، مزاحم، مزاحمت"
+    },
+    {
+        "root": "ز خ ر",
+        "masdar": "زخر",
+        "translation": "بھرنا",
+        "mustamalat": "زخار، ذخیرہ"
+    },
+    {
+        "root": "ز ر ع",
+        "masdar": "زرع",
+        "translation": "کھیتی کرنا",
+        "mustamalat": "زراعت، مزارع، مزروعہ"
+    },
+    {
+        "root": "ز ع ج",
+        "masdar": "زعج",
+        "translation": "پریشان کرنا",
+        "mustamalat": "انزعاج"
+    },
+    {
+        "root": "ز ع م",
+        "masdar": "زعم",
+        "translation": "گمان کرنا",
+        "mustamalat": "زعم، زعیم"
+    },
+    {
+        "root": "ز ف ر",
+        "masdar": "زفر",
+        "translation": "سانس کھینچنا",
+        "mustamalat": "مظفر"
+    },
+    {
+        "root": "ز ک م",
+        "masdar": "زکم",
+        "translation": "زکام ہونا",
+        "mustamalat": "زکام"
+    },
+    {
+        "root": "ز ل ج",
+        "masdar": "زلج",
+        "translation": "پھسلنا",
+        "mustamalat": "زلج"
+    },
+    {
+        "root": "ز ل ف",
+        "masdar": "زلف",
+        "translation": "قریب ہونا",
+        "mustamalat": "مزدلفہ، زلف"
+    },
+    {
+        "root": "ز ل ق",
+        "masdar": "زلق",
+        "translation": "پھسلنا",
+        "mustamalat": "زلق، لغزش"
+    },
+    {
+        "root": "ز م ج",
+        "masdar": "زمج",
+        "translation": "ملانا",
+        "mustamalat": "زمج"
+    },
+    {
+        "root": "ز م ر",
+        "masdar": "زمر",
+        "translation": "گروہ بنانا",
+        "mustamalat": "زمرہ، زمر"
+    },
+    {
+        "root": "ز م م",
+        "masdar": "زم",
+        "translation": "باندھنا",
+        "mustamalat": "زمام"
+    },
+    {
+        "root": "ز م ن",
+        "masdar": "زمن",
+        "translation": "وقت گزرنا",
+        "mustamalat": "زمانہ، زمن"
+    },
+    {
+        "root": "ز ہ د",
+        "masdar": "زہد",
+        "translation": "بے رغبتی کرنا",
+        "mustamalat": "زہد، زاہد"
+    },
+    {
+        "root": "ز ہ ر",
+        "masdar": "زہر",
+        "translation": "چمکنا",
+        "mustamalat": "زہرہ، ازہر، مظہر"
+    },
+    {
+        "root": "ز ہ ق",
+        "masdar": "زہق",
+        "translation": "نکل جانا یا مٹ جانا",
+        "mustamalat": "زہوق"
+    },
+    {
+        "root": "س ب ب",
+        "masdar": "سبب",
+        "translation": "قطع کرنا / جوڑنا",
+        "mustamalat": "سبب، اسباب، مسبب"
+    },
+    {
+        "root": "س ب ح",
+        "masdar": "سبح",
+        "translation": "تیرنا / پاکی بیان کرنا",
+        "mustamalat": "سبحان، تسبیح، مسبح"
+    },
+    {
+        "root": "س ب خ",
+        "masdar": "سبخ",
+        "translation": "نمکین زمین ہونا",
+        "mustamalat": "سبخہ"
+    },
+    {
+        "root": "س ب ط",
+        "masdar": "سبط",
+        "translation": "پھیلنا",
+        "mustamalat": "سبط، اسباط"
+    },
+    {
+        "root": "س ب ع",
+        "masdar": "سبع",
+        "translation": "سات گنا کرنا",
+        "mustamalat": "سبع، ہفتہ"
+    },
+    {
+        "root": "س ب ق",
+        "masdar": "سبق",
+        "translation": "آگے بڑھنا",
+        "mustamalat": "سبق، سابق، سابقہ، مسابقت"
+    },
+    {
+        "root": "س ب ک",
+        "masdar": "سبک",
+        "translation": "پگھلانا",
+        "mustamalat": "سبک، مسبوک"
+    },
+    {
+        "root": "س ب ل",
+        "masdar": "سبل",
+        "translation": "لٹکنا یا راستہ ہونا",
+        "mustamalat": "سبل، سبیل"
+    },
+    {
+        "root": "س ت ر",
+        "masdar": "ستر",
+        "translation": "چھپانا",
+        "mustamalat": "ستر، مستور، ستاری"
+    },
+    {
+        "root": "س ج د",
+        "masdar": "سجود",
+        "translation": "سجدہ کرنا",
+        "mustamalat": "ساجد، مسجود، مسجد، مساجد، سجدہ، سجاد"
+    },
+    {
+        "root": "س ج ر",
+        "masdar": "سجر",
+        "translation": "آگ سلگانا",
+        "mustamalat": "سجر"
+    },
+    {
+        "root": "س ج ل",
+        "masdar": "سجل",
+        "translation": "لکھنا",
+        "mustamalat": "سجل، سجلات"
+    },
+    {
+        "root": "س ج ن",
+        "masdar": "سجن",
+        "translation": "قید کرنا",
+        "mustamalat": "سجن، مسجون، سجین"
+    },
+    {
+        "root": "س ح ب",
+        "masdar": "سحب",
+        "translation": "کھینچنا",
+        "mustamalat": "سحاب"
+    },
+    {
+        "root": "س ح ر",
+        "masdar": "سحر",
+        "translation": "جادو کرنا",
+        "mustamalat": "سحر، ساحر، مسحور"
+    },
+    {
+        "root": "س ح ق",
+        "masdar": "سحق",
+        "translation": "پیسنا",
+        "mustamalat": "سحیق"
+    },
+    {
+        "root": "س خ ر",
+        "masdar": "سخر",
+        "translation": "کام میں لانا",
+        "mustamalat": "تسخیر، مسخر، مسخرہ"
+    },
+    {
+        "root": "س خ ط",
+        "masdar": "سخط",
+        "translation": "ناراض ہونا",
+        "mustamalat": "سخط"
+    },
+    {
+        "root": "س خ ف",
+        "masdar": "سخف",
+        "translation": "بیوقوف ہونا",
+        "mustamalat": "سخافت، سخیف"
+    },
+    {
+        "root": "س د د",
+        "masdar": "سد",
+        "translation": "بند کرنا",
+        "mustamalat": "سد، سدید، مسدود"
+    },
+    {
+        "root": "س د س",
+        "masdar": "سدس",
+        "translation": "چھٹا حصہ ہونا",
+        "mustamalat": "سدس، مسدس"
+    },
+    {
+        "root": "س د ف",
+        "masdar": "سدف",
+        "translation": "اندھیرا ہونا",
+        "mustamalat": "سدف"
+    },
+    {
+        "root": "س ر ب",
+        "masdar": "سرب",
+        "translation": "نکلنا / بہنا",
+        "mustamalat": "سرب، سراب، تسریب"
+    },
+    {
+        "root": "س ر ج",
+        "masdar": "سرج",
+        "translation": "روشن ہونا",
+        "mustamalat": "سراج"
+    },
+    {
+        "root": "س ر ح",
+        "masdar": "سرح",
+        "translation": "کھلا چھوڑنا",
+        "mustamalat": "سرح، مسرح"
+    },
+    {
+        "root": "س ر د",
+        "masdar": "سرد",
+        "translation": "لگاتار ہونا",
+        "mustamalat": "سرد"
+    },
+    {
+        "root": "س ر ر",
+        "masdar": "سرور",
+        "translation": "خوش ہونا",
+        "mustamalat": "سرور، مسرور، اسرار"
+    },
+    {
+        "root": "س ر ط",
+        "masdar": "سرط",
+        "translation": "نگلنا",
+        "mustamalat": "صراط"
+    },
+    {
+        "root": "س ر ع",
+        "masdar": "سرعت",
+        "translation": "جلدی کرنا",
+        "mustamalat": "سرعت، سریع، مسارع"
+    },
+    {
+        "root": "س ر ق",
+        "masdar": "سرق",
+        "translation": "چوری کرنا",
+        "mustamalat": "سرقہ، سارق، مسروقہ"
+    },
+    {
+        "root": "س ر م",
+        "masdar": "سرم",
+        "translation": "کاٹنا / ہمیشہ رہنا",
+        "mustamalat": "سرمد، سرمدی"
+    },
+    {
+        "root": "س ط ح",
+        "masdar": "سطح",
+        "translation": "پھیلانا",
+        "mustamalat": "سطح، مسطح"
+    },
+    {
+        "root": "س ط ر",
+        "masdar": "سطر",
+        "translation": "لکیر کھینچنا",
+        "mustamalat": "سطر، مسطر، سطور"
+    },
+    {
+        "root": "س ط ع",
+        "masdar": "سطوع",
+        "translation": "چمکنا",
+        "mustamalat": "ساطع"
+    },
+    {
+        "root": "س ع د",
+        "masdar": "سعد",
+        "translation": "نیک بخت ہونا",
+        "mustamalat": "مسعود، سعادت، سعید"
+    },
+    {
+        "root": "س ع ر",
+        "masdar": "سعر",
+        "translation": "بھڑکانا",
+        "mustamalat": "سعیر، مسعر"
+    },
+    {
+        "root": "س ع ف",
+        "masdar": "سعف",
+        "translation": "مدد کرنا",
+        "mustamalat": "اسعاف، مسعف"
+    },
+    {
+        "root": "س ف ر",
+        "masdar": "سفر",
+        "translation": "سفر کرنا",
+        "mustamalat": "سفر، مسافر، مسافرت"
+    },
+    {
+        "root": "س ف ک",
+        "masdar": "سفک",
+        "translation": "خون بہانا",
+        "mustamalat": "سفاک، سفاکی"
+    },
+    {
+        "root": "س ف ل",
+        "masdar": "سفل",
+        "translation": "نیچے ہونا",
+        "mustamalat": "سفل، سافل، اسفل، سفلی"
+    },
+    {
+        "root": "س ف ن",
+        "masdar": "سفن",
+        "translation": "چھلنا",
+        "mustamalat": "سفینہ"
+    },
+    {
+        "root": "س ف ہ",
+        "masdar": "سفاہت",
+        "translation": "بیوقوف ہونا",
+        "mustamalat": "سفاہت، سفیہ"
+    },
+    {
+        "root": "س ق ط",
+        "masdar": "سقوط",
+        "translation": "گرنا",
+        "mustamalat": "سقوط، ساقط، مسقط"
+    },
+    {
+        "root": "س ق ف",
+        "masdar": "سقف",
+        "translation": "چھت ڈالنا",
+        "mustamalat": "سقف، مسقف"
+    },
+    {
+        "root": "س ق م",
+        "masdar": "سقم",
+        "translation": "بیمار ہونا",
+        "mustamalat": "سقم، سقیم"
+    },
+    {
+        "root": "س ک ب",
+        "masdar": "سکب",
+        "translation": "بہانا",
+        "mustamalat": "سکب"
+    },
+    {
+        "root": "س ک ت",
+        "masdar": "سکوت",
+        "translation": "خاموش ہونا",
+        "mustamalat": "سکوت، ساکت"
+    },
+    {
+        "root": "س ک ر",
+        "masdar": "سکر",
+        "translation": "نشہ ہونا",
+        "mustamalat": "سکر، سکرات، مسکور"
+    },
+    {
+        "root": "س ک ن",
+        "masdar": "سکون",
+        "translation": "ٹھہرنا",
+        "mustamalat": "سکون، ساکن، مسکن، سکونت"
+    },
+    {
+        "root": "س ل ب",
+        "masdar": "سلب",
+        "translation": "چھین لینا",
+        "mustamalat": "سلب، مسلوب"
+    },
+    {
+        "root": "س ل ح",
+        "masdar": "سلح",
+        "translation": "ہتھیار لینا",
+        "mustamalat": "سلاح، مسلح، اسلحہ"
+    },
+    {
+        "root": "س ل خ",
+        "masdar": "سلخ",
+        "translation": "کھال اتارنا",
+        "mustamalat": "مسلخ"
+    },
+    {
+        "root": "س ل س",
+        "masdar": "سلس",
+        "translation": "نرم ہونا",
+        "mustamalat": "سلس، سلیس، سلسلہ"
+    },
+    {
+        "root": "س ل ط",
+        "masdar": "سلط",
+        "translation": "غالب ہونا",
+        "mustamalat": "سلطان، سلطنت، مسلط"
+    },
+    {
+        "root": "س ل ف",
+        "masdar": "سلف",
+        "translation": "گزر جانا",
+        "mustamalat": "سلف، اسلاف"
+    },
+    {
+        "root": "س ل ق",
+        "masdar": "سلق",
+        "translation": "ابالنا",
+        "mustamalat": "مسلوق"
+    },
+    {
+        "root": "س ل ک",
+        "masdar": "سلک",
+        "translation": "راستہ چلنا",
+        "mustamalat": "سلک، مسلک، سلوک"
+    },
+    {
+        "root": "س ل ل",
+        "masdar": "سل",
+        "translation": "نکالنا",
+        "mustamalat": "تسلسل، سلسلہ"
+    },
+    {
+        "root": "س ل م",
+        "masdar": "سلامتی",
+        "translation": "محفوظ رہنا",
+        "mustamalat": "سلامتی، سالم، مسلم، اسلام"
+    },
+    {
+        "root": "س م ح",
+        "masdar": "سمح",
+        "translation": "سخاوت کرنا",
+        "mustamalat": "سمح، مسامحت"
+    },
+    {
+        "root": "س م ر",
+        "masdar": "سمر",
+        "translation": "رات کو بات کرنا",
+        "mustamalat": "سمر"
+    },
+    {
+        "root": "س م ط",
+        "masdar": "سمط",
+        "translation": "لٹکانا",
+        "mustamalat": "سمط"
+    },
+    {
+        "root": "س م ع",
+        "masdar": "سمع",
+        "translation": "سننا",
+        "mustamalat": "سمع، سامع، سماعت، مسموع"
+    },
+    {
+        "root": "س م ک",
+        "masdar": "سمک",
+        "translation": "بلند ہونا",
+        "mustamalat": "سمک، سماک"
+    },
+    {
+        "root": "س م م",
+        "masdar": "سم",
+        "translation": "زہر دینا",
+        "mustamalat": "سم، مسوم، مسموم"
+    },
+    {
+        "root": "س م ن",
+        "masdar": "سمن",
+        "translation": "موٹا ہونا",
+        "mustamalat": "سمین"
+    },
+    {
+        "root": "س ن ح",
+        "masdar": "سنح",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "سانحہ، سوانح"
+    },
+    {
+        "root": "س ن د",
+        "masdar": "سند",
+        "translation": "سہارا لینا",
+        "mustamalat": "سند، مستند، استناد"
+    },
+    {
+        "root": "س ن ن",
+        "masdar": "سن",
+        "translation": "جاری کرنا",
+        "mustamalat": "سنن، سنت، مسنون"
+    },
+    {
+        "root": "س ن ہ",
+        "masdar": "سنہ",
+        "translation": "سال گزرنا",
+        "mustamalat": "سنہ، سنوات"
+    },
+    {
+        "root": "س ہ ر",
+        "masdar": "سہر",
+        "translation": "جاگنا",
+        "mustamalat": "سحر"
+    },
+    {
+        "root": "س ہ ل",
+        "masdar": "سہولت",
+        "translation": "نرم ہونا",
+        "mustamalat": "سہل، سہولت، تسہیل"
+    },
+    {
+        "root": "س ہ م",
+        "masdar": "سہم",
+        "translation": "حصہ لینا",
+        "mustamalat": "سہم، سہام، مساہم"
+    },
+    {
+        "root": "ش ب ب",
+        "masdar": "شب",
+        "translation": "جوان ہونا",
+        "mustamalat": "شباب، شب"
+    },
+    {
+        "root": "ش ب ح",
+        "masdar": "شبح",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "شبح"
+    },
+    {
+        "root": "ش ب ع",
+        "masdar": "شبع",
+        "translation": "سیر ہونا",
+        "mustamalat": "شبع"
+    },
+    {
+        "root": "ش ب ک",
+        "masdar": "شبک",
+        "translation": "ملنا",
+        "mustamalat": "شبکہ، مشبک"
+    },
+    {
+        "root": "ش ب ہ",
+        "masdar": "شبہ",
+        "translation": "مشابہ ہونا",
+        "mustamalat": "شبہ، تشبیہ، مشابہت"
+    },
+    {
+        "root": "ش ت ت",
+        "masdar": "شت",
+        "translation": "بکھرنا",
+        "mustamalat": "شتات"
+    },
+    {
+        "root": "ش ت م",
+        "masdar": "شتم",
+        "translation": "گالی دینا",
+        "mustamalat": "شتم، شاتم"
+    },
+    {
+        "root": "ش ج ر",
+        "masdar": "شجر",
+        "translation": "درخت ہونا",
+        "mustamalat": "شجر، اشجار، مشجر"
+    },
+    {
+        "root": "ش ج ع",
+        "masdar": "شجاعت",
+        "translation": "بہادر ہونا",
+        "mustamalat": "شجاعت، شجاع"
+    },
+    {
+        "root": "ش ح ط",
+        "masdar": "شحط",
+        "translation": "دور ہونا",
+        "mustamalat": "شحط"
+    },
+    {
+        "root": "ش ح ن",
+        "masdar": "شحن",
+        "translation": "بھرنا",
+        "mustamalat": "شحنہ، مشحون"
+    },
+    {
+        "root": "ش خ ص",
+        "masdar": "شخص",
+        "translation": "فرد ہونا",
+        "mustamalat": "شخص، شخصیت، اشخاص"
+    },
+    {
+        "root": "ش د د",
+        "masdar": "شدت",
+        "translation": "سخت ہونا",
+        "mustamalat": "شدید، شدت، تشدید"
+    },
+    {
+        "root": "ش ذ ر",
+        "masdar": "شذر",
+        "translation": "بکھرنا",
+        "mustamalat": "شذرات"
+    },
+    {
+        "root": "ش ر ب",
+        "masdar": "شرب",
+        "translation": "پینا",
+        "mustamalat": "شربت، شراب، مشروب، شارب"
+    },
+    {
+        "root": "ش ر ح",
+        "masdar": "شرح",
+        "translation": "کھولنا",
+        "mustamalat": "شرح، شارح، مشروح"
+    },
+    {
+        "root": "ش ر ر",
+        "masdar": "شر",
+        "translation": "برا ہونا",
+        "mustamalat": "شر، شرارت، شریر"
+    },
+    {
+        "root": "ش ر ط",
+        "masdar": "شرط",
+        "translation": "شرط لگانا",
+        "mustamalat": "شرط، شرائط، مشروط"
+    },
+    {
+        "root": "ش ر ع",
+        "masdar": "شرع",
+        "translation": "راستہ بنانا",
+        "mustamalat": "شریعت، شرع، شارع، مشروع"
+    },
+    {
+        "root": "ش ر ف",
+        "masdar": "شرف",
+        "translation": "بزرگ ہونا",
+        "mustamalat": "شرف، شریف، مشرف، اشراف"
+    },
+    {
+        "root": "ش ر ق",
+        "masdar": "شرق",
+        "translation": "سورج نکلنا",
+        "mustamalat": "مشرق، اشراق، شرق"
+    },
+    {
+        "root": "ش ر ک",
+        "masdar": "شرکت",
+        "translation": "شریک ہونا",
+        "mustamalat": "شرکت، شریک، مشرک، اشتراک"
+    },
+    {
+        "root": "ش ع ر",
+        "masdar": "شعور",
+        "translation": "جاننا",
+        "mustamalat": "شعور، شاعر، مشاعرہ، شعر"
+    },
+    {
+        "root": "ش ع ل",
+        "masdar": "شعل",
+        "translation": "بھڑکانا",
+        "mustamalat": "شعلہ، مشعل، اشتعال"
+    },
+    {
+        "root": "ش غ ب",
+        "masdar": "شغب",
+        "translation": "ہنگامہ کرنا",
+        "mustamalat": "شغب"
+    },
+    {
+        "root": "ش غ ف",
+        "masdar": "شغف",
+        "translation": "محبت میں ڈوبنا",
+        "mustamalat": "شغف"
+    },
+    {
+        "root": "ش غ ل",
+        "masdar": "شغل",
+        "translation": "مصروف ہونا",
+        "mustamalat": "شغل، مشغول، مشغلہ"
+    },
+    {
+        "root": "ش ف ع",
+        "masdar": "شفاعت",
+        "translation": "سفارش کرنا",
+        "mustamalat": "شفاعت، شفیع، شافع"
+    },
+    {
+        "root": "ش ف ق",
+        "masdar": "شفق",
+        "translation": "مہربانی کرنا",
+        "mustamalat": "شفق، شفقت، شفیق"
+    },
+    {
+        "root": "ش ف ن",
+        "masdar": "شفن",
+        "translation": "دیکھنا",
+        "mustamalat": "شفن"
+    },
+    {
+        "root": "ش ق ق",
+        "masdar": "شق",
+        "translation": "پھاڑنا",
+        "mustamalat": "شق، انشقاق، مشقت"
+    },
+    {
+        "root": "ش ک ر",
+        "masdar": "شکر",
+        "translation": "احسان ماننا",
+        "mustamalat": "شکر، شاکر، مشکور"
+    },
+    {
+        "root": "ش ک ک",
+        "masdar": "شک",
+        "translation": "شبہ کرنا",
+        "mustamalat": "شک، مشکوک"
+    },
+    {
+        "root": "ش ک ل",
+        "masdar": "شکل",
+        "translation": "صورت بنانا",
+        "mustamalat": "شکل، اشکال، مشکل"
+    },
+    {
+        "root": "ش م س",
+        "masdar": "شمس",
+        "translation": "دھوپ نکلنا",
+        "mustamalat": "شمس، شمسی"
+    },
+    {
+        "root": "ش م ل",
+        "masdar": "شمل",
+        "translation": "گھیرنا یا شامل کرنا",
+        "mustamalat": "شامل، شمولیت، مشتمل، شمال"
+    },
+    {
+        "root": "ش م م",
+        "masdar": "شم",
+        "translation": "سونگھنا",
+        "mustamalat": "شامہ، مشموم"
+    },
+    {
+        "root": "ش ن ج",
+        "masdar": "شنج",
+        "translation": "سکڑنا",
+        "mustamalat": "تشنج"
+    },
+    {
+        "root": "ش ن ع",
+        "masdar": "شنع",
+        "translation": "برا ہونا",
+        "mustamalat": "شنات، شنیع"
+    },
+    {
+        "root": "ش ن ق",
+        "masdar": "شنق",
+        "translation": "پھانسی دینا",
+        "mustamalat": "مشنقہ"
+    },
+    {
+        "root": "ش ہ ب",
+        "masdar": "شہب",
+        "translation": "روشن ہونا",
+        "mustamalat": "شہاب، شہاب ثاقب"
+    },
+    {
+        "root": "ش ہ د",
+        "masdar": "شہادت",
+        "translation": "گواہی دینا",
+        "mustamalat": "شہادت، شاہد، مشہود، شہید"
+    },
+    {
+        "root": "ش ہ ر",
+        "masdar": "شہر",
+        "translation": "مشہور ہونا",
+        "mustamalat": "شہر، شہرت، مشہور، اشتہار"
+    },
+    {
+        "root": "ش ہ ق",
+        "masdar": "شہق",
+        "translation": "بلند ہونا",
+        "mustamalat": "شہق"
+    },
+    {
+        "root": "ش ہ م",
+        "masdar": "شہم",
+        "translation": "بہادر ہونا",
+        "mustamalat": "شہامت"
+    },
+    {
+        "root": "ص ب ح",
+        "masdar": "صبح",
+        "translation": "روشن ہونا",
+        "mustamalat": "صبح، مصباح، صباح"
+    },
+    {
+        "root": "ص ب ر",
+        "masdar": "صبر",
+        "translation": "رکنا",
+        "mustamalat": "صبر، صابر، صبور"
+    },
+    {
+        "root": "ص ب غ",
+        "masdar": "صبغ",
+        "translation": "رنگنا",
+        "mustamalat": "صبغہ"
+    },
+    {
+        "root": "ص ح ب",
+        "masdar": "صحبت",
+        "translation": "ساتھ رہنا",
+        "mustamalat": "صحبت، صاحب، اصحاب"
+    },
+    {
+        "root": "ص ح ح",
+        "masdar": "صحت",
+        "translation": "درست ہونا",
+        "mustamalat": "صحیح، صحت، تصحیح"
+    },
+    {
+        "root": "ص ح ف",
+        "masdar": "صحف",
+        "translation": "لکھنا",
+        "mustamalat": "صحف، صحائف، صحیفہ، صحافی"
+    },
+    {
+        "root": "ص ح ن",
+        "masdar": "صحن",
+        "translation": "کشادہ ہونا",
+        "mustamalat": "صحن"
+    },
+    {
+        "root": "ص خ ب",
+        "masdar": "صخب",
+        "translation": "شور مچانا",
+        "mustamalat": "صخب"
+    },
+    {
+        "root": "ص د د",
+        "masdar": "صدد",
+        "translation": "قصد کرنا",
+        "mustamalat": "صدد"
+    },
+    {
+        "root": "ص د ر",
+        "masdar": "صدر",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "صدر، صادر، مصدر"
+    },
+    {
+        "root": "ص د ق",
+        "masdar": "صدق",
+        "translation": "سچ بولنا",
+        "mustamalat": "صدق، صادق، تصدیق، مصدق"
+    },
+    {
+        "root": "ص د م",
+        "masdar": "صدم",
+        "translation": "ٹکرانا",
+        "mustamalat": "صدمہ، تصادم"
+    },
+    {
+        "root": "ص ر ح",
+        "masdar": "صراحت",
+        "translation": "واضح ہونا",
+        "mustamalat": "صراحت، صریح، تصریح"
+    },
+    {
+        "root": "ص ر خ",
+        "masdar": "صرخ",
+        "translation": "چلانا",
+        "mustamalat": "صرخہ، صارخ"
+    },
+    {
+        "root": "ص ر د",
+        "masdar": "صرد",
+        "translation": "ٹھنڈا ہونا",
+        "mustamalat": "صرد"
+    },
+    {
+        "root": "ص ر ر",
+        "masdar": "صر",
+        "translation": "آواز نکالنا",
+        "mustamalat": "صرصر"
+    },
+    {
+        "root": "ص ر ص",
+        "masdar": "صرص",
+        "translation": "آواز پیدا کرنا",
+        "mustamalat": "صرصر"
+    },
+    {
+        "root": "ص ر ع",
+        "masdar": "صرع",
+        "translation": "گرانا",
+        "mustamalat": "صرع، مصروع"
+    },
+    {
+        "root": "ص ر ف",
+        "masdar": "صرف",
+        "translation": "خرچ کرنا",
+        "mustamalat": "صرف، مصرف، مصارف"
+    },
+    {
+        "root": "ص ر م",
+        "masdar": "صرم",
+        "translation": "کاٹنا",
+        "mustamalat": "صرم"
+    },
+    {
+        "root": "ص ع د",
+        "masdar": "صعود",
+        "translation": "چڑھنا",
+        "mustamalat": "صعود، صاعد"
+    },
+    {
+        "root": "ص ع ق",
+        "masdar": "صعق",
+        "translation": "بے ہوش ہونا",
+        "mustamalat": "صاعقہ"
+    },
+    {
+        "root": "ص غ ر",
+        "masdar": "صغر",
+        "translation": "چھوٹا ہونا",
+        "mustamalat": "صغیر، اصغر، صغریٰ"
+    },
+    {
+        "root": "ص ف ح",
+        "masdar": "صفح",
+        "translation": "پھیلانا / معاف کرنا",
+        "mustamalat": "صفحہ، مصافحہ، صفح"
+    },
+    {
+        "root": "ص ف د",
+        "masdar": "صفد",
+        "translation": "باندھنا",
+        "mustamalat": "صفد"
+    },
+    {
+        "root": "ص ف ر",
+        "masdar": "صفر",
+        "translation": "خالی ہونا",
+        "mustamalat": "صفر، صفیری"
+    },
+    {
+        "root": "ص ف ف",
+        "masdar": "صف",
+        "translation": "قطار بنانا",
+        "mustamalat": "صف، صفوف، مصفوف"
+    },
+    {
+        "root": "ص ف ق",
+        "masdar": "صفق",
+        "translation": "سودا کرنا / تالی بجانا",
+        "mustamalat": "صفقت"
+    },
+    {
+        "root": "ص ف ن",
+        "masdar": "صفن",
+        "translation": "صف باندھ کر کھڑا ہونا",
+        "mustamalat": "صافنات"
+    },
+    {
+        "root": "ص ق ل",
+        "masdar": "صقل",
+        "translation": "پالش کرنا",
+        "mustamalat": "صیقل"
+    },
+    {
+        "root": "ص ک ک",
+        "masdar": "صک",
+        "translation": "مارنا / لکھنا",
+        "mustamalat": "مسکوک، مسکوکات"
+    },
+    {
+        "root": "ص ل ب",
+        "masdar": "صلب",
+        "translation": "سخت ہونا",
+        "mustamalat": "صلب، صلیب"
+    },
+    {
+        "root": "ص ل ح",
+        "masdar": "صلح",
+        "translation": "ملنا",
+        "mustamalat": "صلح، صالح، مصلحت، اصلاح"
+    },
+    {
+        "root": "ص ل ف",
+        "masdar": "صلف",
+        "translation": "شیخی مارنا",
+        "mustamalat": "صلف"
+    },
+    {
+        "root": "ص م ت",
+        "masdar": "صمت",
+        "translation": "خاموش ہونا",
+        "mustamalat": "صمت، صامت"
+    },
+    {
+        "root": "ص م د",
+        "masdar": "صمد",
+        "translation": "بے نیاز ہونا",
+        "mustamalat": "صمد"
+    },
+    {
+        "root": "ص م م",
+        "masdar": "صم",
+        "translation": "بہرہ ہونا",
+        "mustamalat": "اصم، صم"
+    },
+    {
+        "root": "ص ن ع",
+        "masdar": "صنع",
+        "translation": "بنانا",
+        "mustamalat": "صنعت، صانع، مصنوع، مصنوعات"
+    },
+    {
+        "root": "ص ن ف",
+        "masdar": "صنف",
+        "translation": "قسم بنانا",
+        "mustamalat": "صنف، تصنیف، مصنف"
+    },
+    {
+        "root": "ص ن م",
+        "masdar": "صنم",
+        "translation": "بت بنانا",
+        "mustamalat": "صنم، اصنام"
+    },
+    {
+        "root": "ض ب ب",
+        "masdar": "ضب",
+        "translation": "گھنا ہونا",
+        "mustamalat": "ضباب"
+    },
+    {
+        "root": "ض ب ح",
+        "masdar": "ضبح",
+        "translation": "ہانپنا",
+        "mustamalat": "ضبح"
+    },
+    {
+        "root": "ض ب ط",
+        "masdar": "ضبط",
+        "translation": "قابو کرنا",
+        "mustamalat": "ضبط، ضابطہ، مضبوط"
+    },
+    {
+        "root": "ض ح ک",
+        "masdar": "ضحک",
+        "translation": "ہنسنا",
+        "mustamalat": "مضحکہ، تضحیک"
+    },
+    {
+        "root": "ض خ م",
+        "masdar": "ضخامت",
+        "translation": "موٹا ہونا",
+        "mustamalat": "ضخامت، ضخیم"
+    },
+    {
+        "root": "ض ر ب",
+        "masdar": "ضرب",
+        "translation": "مارنا",
+        "mustamalat": "ضرب، مضراب، مضروب"
+    },
+    {
+        "root": "ض ر ر",
+        "masdar": "ضرر",
+        "translation": "نقصان پہنچانا",
+        "mustamalat": "ضرر، ضرر رساں، مضرت"
+    },
+    {
+        "root": "ض ع ف",
+        "masdar": "ضعف",
+        "translation": "کمزور ہونا",
+        "mustamalat": "ضعف، ضعیف، مضعف"
+    },
+    {
+        "root": "ض ل ل",
+        "masdar": "ضلالت",
+        "translation": "گمراہ ہونا",
+        "mustamalat": "ضلالت، گمراہ، ضالین"
+    },
+    {
+        "root": "ض م م",
+        "masdar": "ضم",
+        "translation": "ملانا",
+        "mustamalat": "ضم، ضمیمہ، انضمام"
+    },
+    {
+        "root": "ض م ن",
+        "masdar": "ضمان",
+        "translation": "ذمہ لینا",
+        "mustamalat": "ضمانت، ضامن، ضمن، ضمیمہ"
+    },
+    {
+        "root": "ط ب ب",
+        "masdar": "طب",
+        "translation": "علاج کرنا",
+        "mustamalat": "طبیب، طب، طبی"
+    },
+    {
+        "root": "ط ب خ",
+        "masdar": "طبخ",
+        "translation": "پکانا",
+        "mustamalat": "مطبخ، طباخ"
+    },
+    {
+        "root": "ط ب ع",
+        "masdar": "طبع",
+        "translation": "مہر لگانا",
+        "mustamalat": "طبع، طبیعت، مطبوعہ، طباعت"
+    },
+    {
+        "root": "ط ب ق",
+        "masdar": "طبق",
+        "translation": "برابر ہونا",
+        "mustamalat": "طبق، طبقہ، مطابقت، مطابق"
+    },
+    {
+        "root": "ط ب ل",
+        "masdar": "طبل",
+        "translation": "ڈھول بجانا",
+        "mustamalat": "طبلہ، طبال"
+    },
+    {
+        "root": "ط ح ل",
+        "masdar": "طحل",
+        "translation": "تلی ہونا",
+        "mustamalat": "طحال"
+    },
+    {
+        "root": "ط ح ن",
+        "masdar": "طحن",
+        "translation": "پیسنا",
+        "mustamalat": "طاحونہ"
+    },
+    {
+        "root": "ط ر ح",
+        "masdar": "طرح",
+        "translation": "ڈالنا",
+        "mustamalat": "طرح، مطرح"
+    },
+    {
+        "root": "ط ر د",
+        "masdar": "طرد",
+        "translation": "نکالنا",
+        "mustamalat": "طرد، مطرود"
+    },
+    {
+        "root": "ط ر ر",
+        "masdar": "طر",
+        "translation": "کاٹنا",
+        "mustamalat": "طرار"
+    },
+    {
+        "root": "ط ر ز",
+        "masdar": "طرز",
+        "translation": "طریقہ بنانا",
+        "mustamalat": "طرز"
+    },
+    {
+        "root": "ط ر ف",
+        "masdar": "طرف",
+        "translation": "کنارہ",
+        "mustamalat": "طرف، اطراف، طرفین"
+    },
+    {
+        "root": "ط ر ق",
+        "masdar": "طرق",
+        "translation": "کھٹکھٹانا",
+        "mustamalat": "طریقہ، طارق، طرق"
+    },
+    {
+        "root": "ط ع م",
+        "masdar": "طعم",
+        "translation": "کھانا",
+        "mustamalat": "طعام، مطعم"
+    },
+    {
+        "root": "ط ع ن",
+        "masdar": "طعن",
+        "translation": "طعنہ دینا",
+        "mustamalat": "طعن، طعنہ، مطعون"
+    },
+    {
+        "root": "ط ف ح",
+        "masdar": "طفح",
+        "translation": "بھر کر بہنا",
+        "mustamalat": "طفح"
+    },
+    {
+        "root": "ط ف ل",
+        "masdar": "طفل",
+        "translation": "بچہ ہونا",
+        "mustamalat": "طفل، اطفال"
+    },
+    {
+        "root": "ط ل ب",
+        "masdar": "طلب",
+        "translation": "مانگنا",
+        "mustamalat": "طلب، طالب، مطلوب، مطالبہ"
+    },
+    {
+        "root": "ط ل س",
+        "masdar": "طلس",
+        "translation": "مٹانا",
+        "mustamalat": "طلسم"
+    },
+    {
+        "root": "ط ل ع",
+        "masdar": "طلوع",
+        "translation": "نکلنا",
+        "mustamalat": "طلوع، طالع، مطلع"
+    },
+    {
+        "root": "ط ل ق",
+        "masdar": "طلاق",
+        "translation": "چھوڑنا",
+        "mustamalat": "طلاق، مطلق، متعلق"
+    },
+    {
+        "root": "ط ل ل",
+        "masdar": "طل",
+        "translation": "مٹانا",
+        "mustamalat": "اطلال"
+    },
+    {
+        "root": "ط م س",
+        "masdar": "طمس",
+        "translation": "مٹانا",
+        "mustamalat": "طمس"
+    },
+    {
+        "root": "ط م ع",
+        "masdar": "طمع",
+        "translation": "لالچ کرنا",
+        "mustamalat": "طمع، طامع"
+    },
+    {
+        "root": "ط ن ن",
+        "masdar": "طن",
+        "translation": "بجنا",
+        "mustamalat": "طنطنہ"
+    },
+    {
+        "root": "ط ہ ر",
+        "masdar": "طہارت",
+        "translation": "پاک ہونا",
+        "mustamalat": "طہر، طہارت، مطہر، طاہر"
+    },
+    {
+        "root": "ظ ر ف",
+        "masdar": "ظرف",
+        "translation": "گنجائش رکھنا",
+        "mustamalat": "ظرف، ظروف، مظروف"
+    },
+    {
+        "root": "ظ ف ر",
+        "masdar": "ظفر",
+        "translation": "کامیاب ہونا",
+        "mustamalat": "ظفر، مظفر"
+    },
+    {
+        "root": "ظ ل ل",
+        "masdar": "ظل",
+        "translation": "سایہ کرنا",
+        "mustamalat": "ظل، ظلال"
+    },
+    {
+        "root": "ظ ل م",
+        "masdar": "ظلم",
+        "translation": "زیادتی کرنا",
+        "mustamalat": "ظلم، ظالم، مظلوم، ظلمات"
+    },
+    {
+        "root": "ظ ن ن",
+        "masdar": "ظن",
+        "translation": "گمان کرنا",
+        "mustamalat": "ظن، مظنون، بدظن"
+    },
+    {
+        "root": "ظ ہ ر",
+        "masdar": "ظہور",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "ظہور، ظاہر، مظہر، اظہار"
+    },
+    {
+        "root": "ع ب ث",
+        "masdar": "عبث",
+        "translation": "بے فائدہ کام کرنا",
+        "mustamalat": "عبث"
+    },
+    {
+        "root": "ع ب د",
+        "masdar": "عبادت",
+        "translation": "بندگی کرنا",
+        "mustamalat": "عبد، عابد، معبود، عبادت"
+    },
+    {
+        "root": "ع ب ر",
+        "masdar": "عبور",
+        "translation": "پار کرنا",
+        "mustamalat": "عبور، عبرت، معبر"
+    },
+    {
+        "root": "ع ب س",
+        "masdar": "عبس",
+        "translation": "منہ بنانا",
+        "mustamalat": "عبس، عبوس"
+    },
+    {
+        "root": "ع ب ق",
+        "masdar": "عبق",
+        "translation": "مہکنا",
+        "mustamalat": "عبقری"
+    },
+    {
+        "root": "ع ت ب",
+        "masdar": "عتاب",
+        "translation": "ناراض ہونا",
+        "mustamalat": "عتاب، معتوب"
+    },
+    {
+        "root": "ع ت ق",
+        "masdar": "عتق",
+        "translation": "آزاد ہونا",
+        "mustamalat": "عتیق، معتق، عتق"
+    },
+    {
+        "root": "ع ت م",
+        "masdar": "عتمہ",
+        "translation": "تاریک ہونا",
+        "mustamalat": "عتمہ"
+    },
+    {
+        "root": "ع ث ر",
+        "masdar": "عثرہ",
+        "translation": "ٹھوکر کھانا",
+        "mustamalat": "عثرہ"
+    },
+    {
+        "root": "ع ج ب",
+        "masdar": "عجب",
+        "translation": "حیران ہونا",
+        "mustamalat": "عجب، عجیب، تعجب، عجوبہ"
+    },
+    {
+        "root": "ع ج ز",
+        "masdar": "عجز",
+        "translation": "کمزور ہونا",
+        "mustamalat": "عجز، عاجز، معجزہ"
+    },
+    {
+        "root": "ع ج ل",
+        "masdar": "عجلت",
+        "translation": "جلدی کرنا",
+        "mustamalat": "عجلت، عاجل، معجل"
+    },
+    {
+        "root": "ع ج م",
+        "masdar": "عجم",
+        "translation": "گونگا ہونا یا غیر عرب ہونا",
+        "mustamalat": "عجم، عجمی"
+    },
+    {
+        "root": "ع ج ن",
+        "masdar": "عجن",
+        "translation": "گوندھنا",
+        "mustamalat": "معجون"
+    },
+    {
+        "root": "ع د د",
+        "masdar": "عدد",
+        "translation": "گننا",
+        "mustamalat": "عدد، اعداد، تعداد، معدود"
+    },
+    {
+        "root": "ع د ل",
+        "masdar": "عدل",
+        "translation": "انصاف کرنا",
+        "mustamalat": "عدل، عادل، عدالت"
+    },
+    {
+        "root": "ع د م",
+        "masdar": "عدم",
+        "translation": "نہ ہونا",
+        "mustamalat": "عدم، معدوم"
+    },
+    {
+        "root": "ع ذ ب",
+        "masdar": "عذاب",
+        "translation": "تکلیف دینا",
+        "mustamalat": "عذاب، معذب"
+    },
+    {
+        "root": "ع ذ ر",
+        "masdar": "عذر",
+        "translation": "بہانہ کرنا",
+        "mustamalat": "عذر، معذور، معذرت"
+    },
+    {
+        "root": "ع ر ب",
+        "masdar": "عرب",
+        "translation": "فصیح ہونا",
+        "mustamalat": "عرب، عربی، اعراب"
+    },
+    {
+        "root": "ع ر ج",
+        "masdar": "عروج",
+        "translation": "اوپر چڑھنا",
+        "mustamalat": "عروج، معراج"
+    },
+    {
+        "root": "ع ر س",
+        "masdar": "عروس",
+        "translation": "نکاح کرنا",
+        "mustamalat": "عروس، عروسی، عرس"
+    },
+    {
+        "root": "ع ر ش",
+        "masdar": "عرش",
+        "translation": "چھت بنانا",
+        "mustamalat": "عرش، معروش"
+    },
+    {
+        "root": "ع ر ف",
+        "masdar": "عرف",
+        "translation": "پہچاننا",
+        "mustamalat": "عرف، عارف، معروف، معرفت"
+    },
+    {
+        "root": "ع ر ق",
+        "masdar": "عرق",
+        "translation": "پسینہ آنا",
+        "mustamalat": "عرق، عرق آلود"
+    },
+    {
+        "root": "ع ر ک",
+        "masdar": "عرک",
+        "translation": "لڑنا",
+        "mustamalat": "معرکہ"
+    },
+    {
+        "root": "ع ز ز",
+        "masdar": "عزت",
+        "translation": "غالب ہونا / معزز ہونا",
+        "mustamalat": "عزیز، عزت، معزز، اعزاز"
+    },
+    {
+        "root": "ع ز ف",
+        "masdar": "عزف",
+        "translation": "بجانا",
+        "mustamalat": "عزف"
+    },
+    {
+        "root": "ع ز ل",
+        "masdar": "عزل",
+        "translation": "الگ کرنا",
+        "mustamalat": "معزول، عزل"
+    },
+    {
+        "root": "ع ز م",
+        "masdar": "عزم",
+        "translation": "ارادہ کرنا",
+        "mustamalat": "عزم، عازم، عزائم"
+    },
+    {
+        "root": "ع س ر",
+        "masdar": "عسر",
+        "translation": "مشکل ہونا",
+        "mustamalat": "عسر، عسیر"
+    },
+    {
+        "root": "ع س ف",
+        "masdar": "عسف",
+        "translation": "ظلم کرنا",
+        "mustamalat": "تعسف"
+    },
+    {
+        "root": "ع س ل",
+        "masdar": "عسل",
+        "translation": "شہد جمع کرنا",
+        "mustamalat": "عسل"
+    },
+    {
+        "root": "ع ش ر",
+        "masdar": "عشر",
+        "translation": "دسواں حصہ ہونا",
+        "mustamalat": "عشر، عاشورہ، اعشاریہ"
+    },
+    {
+        "root": "ع ش ق",
+        "masdar": "عشق",
+        "translation": "محبت کرنا",
+        "mustamalat": "عشق، عاشق، معشوق"
+    },
+    {
+        "root": "ع ص ب",
+        "masdar": "عصب",
+        "translation": "پٹھا ہونا",
+        "mustamalat": "عصب، عصبیت، اعصاب"
+    },
+    {
+        "root": "ع ص ر",
+        "masdar": "عصر",
+        "translation": "نچوڑنا",
+        "mustamalat": "عصر، عصار، عصیر"
+    },
+    {
+        "root": "ع ص ف",
+        "masdar": "عصف",
+        "translation": "تیزی سے چلنا",
+        "mustamalat": "عاصف"
+    },
+    {
+        "root": "ع ص م",
+        "masdar": "عصمت",
+        "translation": "بچانا",
+        "mustamalat": "عصمت، معصوم"
+    },
+    {
+        "root": "ع ض د",
+        "masdar": "عضد",
+        "translation": "بازو ہونا",
+        "mustamalat": "عضد"
+    },
+    {
+        "root": "ع ض ل",
+        "masdar": "عضل",
+        "translation": "سخت ہونا",
+        "mustamalat": "عضلہ، عضلات"
+    },
+    {
+        "root": "ع ط ر",
+        "masdar": "عطر",
+        "translation": "خوشبو مہکنا",
+        "mustamalat": "عطر، عطار، معطر"
+    },
+    {
+        "root": "ع ط ش",
+        "masdar": "عطش",
+        "translation": "پیاسا ہونا",
+        "mustamalat": "عطش"
+    },
+    {
+        "root": "ع ط ف",
+        "masdar": "عطف",
+        "translation": "جھکنا",
+        "mustamalat": "عطف، عاطف، عطوفت"
+    },
+    {
+        "root": "ع ط ل",
+        "masdar": "عطل",
+        "translation": "بیکار ہونا",
+        "mustamalat": "معطل، تعطیل، عطالت"
+    },
+    {
+        "root": "ع ظ م",
+        "masdar": "عظم",
+        "translation": "بڑا ہونا",
+        "mustamalat": "عظیم، اعظم، عظمت، معظم"
+    },
+    {
+        "root": "ع ف ف",
+        "masdar": "عفت",
+        "translation": "بچنا",
+        "mustamalat": "عفیف، عفت"
+    },
+    {
+        "root": "ع ف ن",
+        "masdar": "عفن",
+        "translation": "بدبو دار ہونا",
+        "mustamalat": "عفونت، متعفن"
+    },
+    {
+        "root": "ع ق ب",
+        "masdar": "عقب",
+        "translation": "پیچھے آنا",
+        "mustamalat": "عقب، عاقب، عقبیٰ، تعاقب"
+    },
+    {
+        "root": "ع ق د",
+        "masdar": "عقد",
+        "translation": "گرہ لگانا",
+        "mustamalat": "عقد، عقیدہ، معقود"
+    },
+    {
+        "root": "ع ق ق",
+        "masdar": "عقق",
+        "translation": "نافرمانی کرنا / کاٹنا",
+        "mustamalat": "عقیقہ، عاق"
+    },
+    {
+        "root": "ع ق ل",
+        "masdar": "عقل",
+        "translation": "سمجھنا",
+        "mustamalat": "عقل، عاقل، معقول"
+    },
+    {
+        "root": "ع ق م",
+        "masdar": "عقم",
+        "translation": "بانجھ ہونا",
+        "mustamalat": "عقیم"
+    },
+    {
+        "root": "ع ک س",
+        "masdar": "عکس",
+        "translation": "الٹنا",
+        "mustamalat": "عکس، عکاس، منعکس"
+    },
+    {
+        "root": "ع ک ف",
+        "masdar": "عکف",
+        "translation": "ٹھہرنا",
+        "mustamalat": "اعتکاف، معتکف"
+    },
+    {
+        "root": "ع ل ق",
+        "masdar": "علق",
+        "translation": "لٹکنا",
+        "mustamalat": "تعلق، متعلق، علائق"
+    },
+    {
+        "root": "ع ل ل",
+        "masdar": "علت",
+        "translation": "بیمار ہونا / وجہ ہونا",
+        "mustamalat": "علت، علیل، معلل"
+    },
+    {
+        "root": "ع ل م",
+        "masdar": "علم",
+        "translation": "جاننا",
+        "mustamalat": "علم، عالم، معلوم، معلم"
+    },
+    {
+        "root": "ع ل ن",
+        "masdar": "علانیہ",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "علانیہ، اعلان، معلن"
+    },
+    {
+        "root": "ع م د",
+        "masdar": "عمد",
+        "translation": "ارادہ کرنا",
+        "mustamalat": "عمد، تعمد، عمداً"
+    },
+    {
+        "root": "ع م ر",
+        "masdar": "عمر",
+        "translation": "آباد کرنا",
+        "mustamalat": "عمر، عمارت، معمور، تعمیر"
+    },
+    {
+        "root": "ع م ق",
+        "masdar": "عمق",
+        "translation": "گہرا ہونا",
+        "mustamalat": "عمق، عمیق"
+    },
+    {
+        "root": "ع م ل",
+        "masdar": "عمل",
+        "translation": "کام کرنا",
+        "mustamalat": "عمل، عامل، معمول، اعمال"
+    },
+    {
+        "root": "ع م م",
+        "masdar": "عموم",
+        "translation": "عام ہونا",
+        "mustamalat": "عام، عمومی، تعمیم"
+    },
+    {
+        "root": "ع ن د",
+        "masdar": "عند",
+        "translation": "پاس ہونا",
+        "mustamalat": "عندیہ"
+    },
+    {
+        "root": "ع ن ف",
+        "masdar": "عنف",
+        "translation": "سختی کرنا",
+        "mustamalat": "عنف، عنیف"
+    },
+    {
+        "root": "ع ن ق",
+        "masdar": "عنق",
+        "translation": "گردن ملانا",
+        "mustamalat": "عنق، معانقہ"
+    },
+    {
+        "root": "ع ہ د",
+        "masdar": "عہد",
+        "translation": "وعدہ کرنا",
+        "mustamalat": "عہد، معاہدہ، عہدنامہ"
+    },
+    {
+        "root": "غ ب ش",
+        "masdar": "غبش",
+        "translation": "اندھیرا ہونا",
+        "mustamalat": "غبش"
+    },
+    {
+        "root": "غ ب ط",
+        "masdar": "غبط",
+        "translation": "رشک کرنا",
+        "mustamalat": "غبطہ"
+    },
+    {
+        "root": "غ ب ن",
+        "masdar": "غبن",
+        "translation": "دھوکا دینا",
+        "mustamalat": "غبن، مغبون"
+    },
+    {
+        "root": "غ د د",
+        "masdar": "غد",
+        "translation": "ورم ہونا",
+        "mustamalat": "غدود"
+    },
+    {
+        "root": "غ د ر",
+        "masdar": "غدر",
+        "translation": "بیوفائی کرنا",
+        "mustamalat": "غدر، غدار"
+    },
+    {
+        "root": "غ ر ب",
+        "masdar": "غروب",
+        "translation": "ڈوبنا",
+        "mustamalat": "غروب، مغرب، غریب، غربت"
+    },
+    {
+        "root": "غ ر ر",
+        "masdar": "غرور",
+        "translation": "دھوکا دینا",
+        "mustamalat": "غرور، مغرور، تغریر"
+    },
+    {
+        "root": "غ ر ض",
+        "masdar": "غرض",
+        "translation": "مقصد ہونا",
+        "mustamalat": "غرض، غرضیکہ، خودغرض"
+    },
+    {
+        "root": "غ ر ف",
+        "masdar": "غرف",
+        "translation": "بھرنا",
+        "mustamalat": "غرفہ"
+    },
+    {
+        "root": "غ ر ق",
+        "masdar": "غرق",
+        "translation": "ڈوبنا",
+        "mustamalat": "غرق، غریق، مغروق"
+    },
+    {
+        "root": "غ ر م",
+        "masdar": "غرامت",
+        "translation": "تاوان دینا",
+        "mustamalat": "غرامت"
+    },
+    {
+        "root": "غ ز ل",
+        "masdar": "غزل",
+        "translation": "کاتنا یا باتیں کرنا",
+        "mustamalat": "غزل، غزال"
+    },
+    {
+        "root": "غ س ق",
+        "masdar": "غسق",
+        "translation": "اندھیرا ہونا",
+        "mustamalat": "غسق"
+    },
+    {
+        "root": "غ س ل",
+        "masdar": "غسل",
+        "translation": "دھونا",
+        "mustamalat": "غسل، غسال، مغسل"
+    },
+    {
+        "root": "غ ص ب",
+        "masdar": "غصب",
+        "translation": "چھیننا",
+        "mustamalat": "غصب، غاصب، مغصوب"
+    },
+    {
+        "root": "غ ص ن",
+        "masdar": "غصن",
+        "translation": "شاخ ہونا",
+        "mustamalat": "غصن"
+    },
+    {
+        "root": "غ ض ب",
+        "masdar": "غضب",
+        "translation": "غصہ کرنا",
+        "mustamalat": "غضب، غضبناک، مغضوب"
+    },
+    {
+        "root": "غ ط س",
+        "masdar": "غطس",
+        "translation": "غوطہ لگانا",
+        "mustamalat": "غطاس"
+    },
+    {
+        "root": "غ ف ر",
+        "masdar": "غفران",
+        "translation": "بخشنا",
+        "mustamalat": "غفران، غفار، غفور، مغفرت"
+    },
+    {
+        "root": "غ ف ل",
+        "masdar": "غفلت",
+        "translation": "بھول جانا",
+        "mustamalat": "غفلت، غافل، متغافل"
+    },
+    {
+        "root": "غ ل ب",
+        "masdar": "غلبہ",
+        "translation": "حاوی ہونا",
+        "mustamalat": "غلبہ، غالب، مغلوب"
+    },
+    {
+        "root": "غ ل ط",
+        "masdar": "غلط",
+        "translation": "بھولنا",
+        "mustamalat": "غلط، غلطی، مغالطہ"
+    },
+    {
+        "root": "غ ل ظ",
+        "masdar": "غلظت",
+        "translation": "موٹا ہونا",
+        "mustamalat": "غلیظ، غلظت"
+    },
+    {
+        "root": "غ ل ف",
+        "masdar": "غلف",
+        "translation": "ڈھانپنا",
+        "mustamalat": "غلاف، مغلف"
+    },
+    {
+        "root": "غ ل ق",
+        "masdar": "غلق",
+        "translation": "بند کرنا",
+        "mustamalat": "مغلق، اغلاق"
+    },
+    {
+        "root": "غ ل م",
+        "masdar": "غلامی",
+        "translation": "بچہ ہونا",
+        "mustamalat": "غلام، غلمان"
+    },
+    {
+        "root": "غ م م",
+        "masdar": "غم",
+        "translation": "ڈھانپنا",
+        "mustamalat": "غم، مغموم"
+    },
+    {
+        "root": "غ ن م",
+        "masdar": "غنیمت",
+        "translation": "فائدہ پانا",
+        "mustamalat": "غنیمت، غنیم"
+    },
+    {
+        "root": "ف ت ح",
+        "masdar": "فتح",
+        "translation": "کھولنا",
+        "mustamalat": "فتح، فاتح، مفتوح"
+    },
+    {
+        "root": "ف ت ر",
+        "masdar": "فترت",
+        "translation": "سست ہونا",
+        "mustamalat": "فترت، فتور"
+    },
+    {
+        "root": "ف ت ش",
+        "masdar": "فتش",
+        "translation": "تلاش کرنا",
+        "mustamalat": "تفتیش، مفتش"
+    },
+    {
+        "root": "ف ت ل",
+        "masdar": "فتل",
+        "translation": "بٹنا یا مروڑنا",
+        "mustamalat": "فتیلہ"
+    },
+    {
+        "root": "ف ت ن",
+        "masdar": "فتنہ",
+        "translation": "آزمانا",
+        "mustamalat": "فتنہ، مفتون"
+    },
+    {
+        "root": "ف ح ش",
+        "masdar": "فحش",
+        "translation": "حد سے بڑھنا",
+        "mustamalat": "فحش، فاحشہ، فواحش"
+    },
+    {
+        "root": "ف ح ص",
+        "masdar": "فحص",
+        "translation": "تلاش کرنا",
+        "mustamalat": "تفحص"
+    },
+    {
+        "root": "ف خ ر",
+        "masdar": "فخر",
+        "translation": "ناز کرنا",
+        "mustamalat": "فخر، فاخر، مفاخرت"
+    },
+    {
+        "root": "ف ر ج",
+        "masdar": "فرج",
+        "translation": "کشادہ کرنا",
+        "mustamalat": "فرج"
+    },
+    {
+        "root": "ف ر ح",
+        "masdar": "فرح",
+        "translation": "خوش ہونا",
+        "mustamalat": "فرحت، مفرح، تفریح"
+    },
+    {
+        "root": "ف ر د",
+        "masdar": "فرد",
+        "translation": "اکیلا ہونا",
+        "mustamalat": "فرد، افراد، مفرد"
+    },
+    {
+        "root": "ف ر ر",
+        "masdar": "فرار",
+        "translation": "بھاگنا",
+        "mustamalat": "فرار، مفرور"
+    },
+    {
+        "root": "ف ر ز",
+        "masdar": "فرز",
+        "translation": "الگ کرنا",
+        "mustamalat": "افراز، مفرز"
+    },
+    {
+        "root": "ف ر س",
+        "masdar": "فرس",
+        "translation": "اندازہ کرنا",
+        "mustamalat": "فراست"
+    },
+    {
+        "root": "ف ر ش",
+        "masdar": "فرش",
+        "translation": "بچھانا",
+        "mustamalat": "فرش، فراش، مفروش"
+    },
+    {
+        "root": "ف ر ص",
+        "masdar": "فرصت",
+        "translation": "موقع ملنا",
+        "mustamalat": "فرصت"
+    },
+    {
+        "root": "ف ر ض",
+        "masdar": "فرض",
+        "translation": "مقرر کرنا",
+        "mustamalat": "فرض، فرائض، مفروضہ"
+    },
+    {
+        "root": "ف ر ط",
+        "masdar": "فرط",
+        "translation": "حد سے بڑھنا",
+        "mustamalat": "افراط، مفرط"
+    },
+    {
+        "root": "ف ر ع",
+        "masdar": "فرع",
+        "translation": "شاخ ہونا",
+        "mustamalat": "فرع، فروع، تفریع"
+    },
+    {
+        "root": "ف ر غ",
+        "masdar": "فراغ",
+        "translation": "خالی ہونا",
+        "mustamalat": "فارغ، فراغت"
+    },
+    {
+        "root": "ف ر ق",
+        "masdar": "فرق",
+        "translation": "الگ کرنا",
+        "mustamalat": "فرق، فارق، مفارقت، تفریق"
+    },
+    {
+        "root": "ف ر ک",
+        "masdar": "فرک",
+        "translation": "ملنا",
+        "mustamalat": "مفروک"
+    },
+    {
+        "root": "ف س خ",
+        "masdar": "فسخ",
+        "translation": "توڑنا",
+        "mustamalat": "فسخ، منسوخ"
+    },
+    {
+        "root": "ف س د",
+        "masdar": "فساد",
+        "translation": "بگاڑنا",
+        "mustamalat": "فساد، مفسد، مفاسد"
+    },
+    {
+        "root": "ف س ق",
+        "masdar": "فسق",
+        "translation": "نافرمانی کرنا",
+        "mustamalat": "فسق، فاسق"
+    },
+    {
+        "root": "ف ص ح",
+        "masdar": "فصاحت",
+        "translation": "صاف بولنا",
+        "mustamalat": "فصاحت، فصیح"
+    },
+    {
+        "root": "ف ص ل",
+        "masdar": "فصل",
+        "translation": "کاٹنا",
+        "mustamalat": "فصل، فاصلہ، فیصلہ، مفصل"
+    },
+    {
+        "root": "ف ص م",
+        "masdar": "فصم",
+        "translation": "توڑنا",
+        "mustamalat": "انفصام"
+    },
+    {
+        "root": "ف ض ح",
+        "masdar": "فضیحت",
+        "translation": "رسوا کرنا",
+        "mustamalat": "فضیحت"
+    },
+    {
+        "root": "ف ض ل",
+        "masdar": "فضل",
+        "translation": "مہربانی کرنا",
+        "mustamalat": "فضل، فاضل، فضیلت"
+    },
+    {
+        "root": "ف ط ر",
+        "masdar": "فطر",
+        "translation": "پیدا کرنا",
+        "mustamalat": "فطرت، فاطر، افطار"
+    },
+    {
+        "root": "ف ط م",
+        "masdar": "فطم",
+        "translation": "دودھ چھڑانا",
+        "mustamalat": "فاطمہ"
+    },
+    {
+        "root": "ف ع ل",
+        "masdar": "فعل",
+        "translation": "کام کرنا",
+        "mustamalat": "فعل، فاعل، مفعول"
+    },
+    {
+        "root": "ف ق د",
+        "masdar": "فقدان",
+        "translation": "گم ہونا",
+        "mustamalat": "فقدان، مفقود"
+    },
+    {
+        "root": "ف ق ر",
+        "masdar": "فقر",
+        "translation": "محتاج ہونا",
+        "mustamalat": "فقر، فقیر، فقراء"
+    },
+    {
+        "root": "ف ق ہ",
+        "masdar": "فقہ",
+        "translation": "سمجھنا",
+        "mustamalat": "فقہ، فقیہ، تفقہ"
+    },
+    {
+        "root": "ف ک ر",
+        "masdar": "فکر",
+        "translation": "سوچنا",
+        "mustamalat": "فکر، مفکر، افکار"
+    },
+    {
+        "root": "ف ک ک",
+        "masdar": "فک",
+        "translation": "الگ کرنا",
+        "mustamalat": "فک، انفکاک"
+    },
+    {
+        "root": "ف ل ح",
+        "masdar": "فلاح",
+        "translation": "کامیاب ہونا",
+        "mustamalat": "فلاح، مفلح"
+    },
+    {
+        "root": "ف ل س",
+        "masdar": "فلس",
+        "translation": "کنگال ہونا",
+        "mustamalat": "مفلس، افلاس"
+    },
+    {
+        "root": "ف ل ق",
+        "masdar": "فلق",
+        "translation": "پھاڑنا",
+        "mustamalat": "فلق"
+    },
+    {
+        "root": "ف ل ک",
+        "masdar": "فلک",
+        "translation": "گول ہونا",
+        "mustamalat": "فلک، افلاک، فلکیات"
+    },
+    {
+        "root": "ف ہ ر",
+        "masdar": "فہر",
+        "translation": "لسٹ بنانا",
+        "mustamalat": "فہرس"
+    },
+    {
+        "root": "ف ہ م",
+        "masdar": "فہم",
+        "translation": "سمجھنا",
+        "mustamalat": "فہم، فہیم، مفہوم، تفہیم"
+    },
+    {
+        "root": "ق ب ح",
+        "masdar": "قباحت",
+        "translation": "برا ہونا",
+        "mustamalat": "قباحت، قبیح"
+    },
+    {
+        "root": "ق ب ر",
+        "masdar": "قبر",
+        "translation": "دفن کرنا",
+        "mustamalat": "قبر، مقبرہ، قبرستان"
+    },
+    {
+        "root": "ق ب ض",
+        "masdar": "قبض",
+        "translation": "پکڑنا",
+        "mustamalat": "قبض، قابض، مقبوضہ"
+    },
+    {
+        "root": "ق ب ل",
+        "masdar": "قبول",
+        "translation": "ماننا",
+        "mustamalat": "قبول، قابل، مقبول، استقبال"
+    },
+    {
+        "root": "ق ت ل",
+        "masdar": "قتل",
+        "translation": "مارنا",
+        "mustamalat": "قتل، قاتل، مقتول"
+    },
+    {
+        "root": "ق ح ط",
+        "masdar": "قحط",
+        "translation": "خشک سالی ہونا",
+        "mustamalat": "قحط"
+    },
+    {
+        "root": "ق ح م",
+        "masdar": "قحم",
+        "translation": "گھسنا",
+        "mustamalat": "اقتحام"
+    },
+    {
+        "root": "ق د ح",
+        "masdar": "قدح",
+        "translation": "برائی بیان کرنا",
+        "mustamalat": "قدح"
+    },
+    {
+        "root": "ق د ر",
+        "masdar": "قدر",
+        "translation": "اندازہ کرنا",
+        "mustamalat": "قدر، قادر، مقدور، قدرت"
+    },
+    {
+        "root": "ق د س",
+        "masdar": "قدس",
+        "translation": "پاک ہونا",
+        "mustamalat": "قدس، مقدس، تقدیس"
+    },
+    {
+        "root": "ق د م",
+        "masdar": "قدم",
+        "translation": "آگے بڑھنا",
+        "mustamalat": "قدم، مقدم، قدیم، تقدم"
+    },
+    {
+        "root": "ق ذ ف",
+        "masdar": "قذف",
+        "translation": "پھینکنا",
+        "mustamalat": "قذف"
+    },
+    {
+        "root": "ق ر ب",
+        "masdar": "قرب",
+        "translation": "نزدیک ہونا",
+        "mustamalat": "قرب، قریب، مقرب، اقارب"
+    },
+    {
+        "root": "ق ر ح",
+        "masdar": "قرح",
+        "translation": "زخمی ہونا",
+        "mustamalat": "قریحہ"
+    },
+    {
+        "root": "ق ر د",
+        "masdar": "قرد",
+        "translation": "بندر ہونا",
+        "mustamalat": "قرد"
+    },
+    {
+        "root": "ق ر ر",
+        "masdar": "قرار",
+        "translation": "ٹھہرنا",
+        "mustamalat": "قرار، مقرر، تقریر، استقرار"
+    },
+    {
+        "root": "ق ر ش",
+        "masdar": "قرش",
+        "translation": "جمع کرنا",
+        "mustamalat": "قریش"
+    },
+    {
+        "root": "ق ر ض",
+        "masdar": "قرض",
+        "translation": "ادھار لینا",
+        "mustamalat": "قرض، مقروض"
+    },
+    {
+        "root": "ق ر ط",
+        "masdar": "قرط",
+        "translation": "کاٹنا",
+        "mustamalat": "قرطاس"
+    },
+    {
+        "root": "ق ر ف",
+        "masdar": "قرف",
+        "translation": "گھن آنا",
+        "mustamalat": "قرف"
+    },
+    {
+        "root": "ق ر ن",
+        "masdar": "قرن",
+        "translation": "ملانا",
+        "mustamalat": "قرن، قرینہ، تقارن، اقران"
+    },
+    {
+        "root": "ق س ط",
+        "masdar": "قسط",
+        "translation": "انصاف کرنا",
+        "mustamalat": "قسط، اقساط"
+    },
+    {
+        "root": "ق س م",
+        "masdar": "قسم",
+        "translation": "بانٹنا",
+        "mustamalat": "قسم، تقسیم، مقسوم، قاسم"
+    },
+    {
+        "root": "ق ص د",
+        "masdar": "قصد",
+        "translation": "ارادہ کرنا",
+        "mustamalat": "قصد، قاصد، مقصود"
+    },
+    {
+        "root": "ق ص ر",
+        "masdar": "قصر",
+        "translation": "چھوٹا کرنا",
+        "mustamalat": "قصر، قصور، مقصر"
+    },
+    {
+        "root": "ق ص ص",
+        "masdar": "قص",
+        "translation": "بیان کرنا",
+        "mustamalat": "قصہ، قصص"
+    },
+    {
+        "root": "ق ص ف",
+        "masdar": "قصف",
+        "translation": "توڑنا یا گرجنا",
+        "mustamalat": "قصف"
+    },
+    {
+        "root": "ق ص م",
+        "masdar": "قصب",
+        "translation": "توڑنا",
+        "mustamalat": "انقصام"
+    },
+    {
+        "root": "ق ض ب",
+        "masdar": "قضب",
+        "translation": "کاٹنا",
+        "mustamalat": "قضبہ"
+    },
+    {
+        "root": "ق ط ب",
+        "masdar": "قطب",
+        "translation": "گھومنا",
+        "mustamalat": "قطب"
+    },
+    {
+        "root": "ق ط ر",
+        "masdar": "قطر",
+        "translation": "ٹپکنا",
+        "mustamalat": "قطرہ، قطار"
+    },
+    {
+        "root": "ق ط ط",
+        "masdar": "قط",
+        "translation": "کاٹنا",
+        "mustamalat": "قط، مقط"
+    },
+    {
+        "root": "ق ط ع",
+        "masdar": "قطع",
+        "translation": "کاٹنا",
+        "mustamalat": "قطع، قاطع، مقطوع، مقاطعہ"
+    },
+    {
+        "root": "ق ط ف",
+        "masdar": "قطاف",
+        "translation": "پھل توڑنا",
+        "mustamalat": "قطاف"
+    },
+    {
+        "root": "ق ط ن",
+        "masdar": "قطن",
+        "translation": "رہنا",
+        "mustamalat": "قطن، قطنی"
+    },
+    {
+        "root": "ق ع د",
+        "masdar": "قعود",
+        "translation": "بیٹھنا",
+        "mustamalat": "مقعد، قاعدہ، قواعد"
+    },
+    {
+        "root": "ق ف ز",
+        "masdar": "قفز",
+        "translation": "کودنا",
+        "mustamalat": "قفز"
+    },
+    {
+        "root": "ق ف ل",
+        "masdar": "قفل",
+        "translation": "تالا لگانا",
+        "mustamalat": "قفل، مقفل"
+    },
+    {
+        "root": "ق ل ب",
+        "masdar": "قلب",
+        "translation": "الٹنا",
+        "mustamalat": "قلب، مقلوب، انقلاب"
+    },
+    {
+        "root": "ق ل د",
+        "masdar": "قلد",
+        "translation": "قلادہ ڈالنا",
+        "mustamalat": "تقلید، مقلد، قلادہ"
+    },
+    {
+        "root": "ق ل ع",
+        "masdar": "قلع",
+        "translation": "اکھاڑنا",
+        "mustamalat": "قلعہ، قلع قمع، مقلوع"
+    },
+    {
+        "root": "ق ل ل",
+        "masdar": "قلت",
+        "translation": "تھوڑا ہونا",
+        "mustamalat": "قلیل، قلت، اقل"
+    },
+    {
+        "root": "ق ل م",
+        "masdar": "قلم",
+        "translation": "تراشنا",
+        "mustamalat": "قلم، مقلم"
+    },
+    {
+        "root": "ق م ح",
+        "masdar": "قمح",
+        "translation": "گیہوں ہونا",
+        "mustamalat": "قمح"
+    },
+    {
+        "root": "ق م ر",
+        "masdar": "قمر",
+        "translation": "چاند روشن ہونا",
+        "mustamalat": "قمر، قمری"
+    },
+    {
+        "root": "ق م ص",
+        "masdar": "قمص",
+        "translation": "قمیص پہنانا",
+        "mustamalat": "قمیص"
+    },
+    {
+        "root": "ق م ع",
+        "masdar": "قمع",
+        "translation": "دبانا",
+        "mustamalat": "قمع، قلع قمع"
+    },
+    {
+        "root": "ق ن ط",
+        "masdar": "قنوط",
+        "translation": "ناامید ہونا",
+        "mustamalat": "قنوط، قانط"
+    },
+    {
+        "root": "ق ن ع",
+        "masdar": "قناعت",
+        "translation": "تھوڑے پر راضی ہونا",
+        "mustamalat": "قناعت، قانع"
+    },
+    {
+        "root": "ق ن ن",
+        "masdar": "قانون",
+        "translation": "اصول بنانا",
+        "mustamalat": "قانون"
+    },
+    {
+        "root": "ق ہ ر",
+        "masdar": "قہر",
+        "translation": "غصہ کرنا",
+        "mustamalat": "قہر، قہار"
+    },
+    {
+        "root": "ک ب د",
+        "masdar": "کبد",
+        "translation": "تکلیف سہنا",
+        "mustamalat": "کبد، کبد و جہد"
+    },
+    {
+        "root": "ک ب ر",
+        "masdar": "کبر",
+        "translation": "بڑا ہونا",
+        "mustamalat": "کبر، کبیر، اکبر، تکبیر"
+    },
+    {
+        "root": "ک ب س",
+        "masdar": "کبس",
+        "translation": "دبانا",
+        "mustamalat": "کبس"
+    },
+    {
+        "root": "ک ت ب",
+        "masdar": "کتابت",
+        "translation": "لکھنا",
+        "mustamalat": "کتاب، کاتب، مکتوب، مکتب"
+    },
+    {
+        "root": "ک ت م",
+        "masdar": "کتمان",
+        "translation": "چھپانا",
+        "mustamalat": "کتمان"
+    },
+    {
+        "root": "ک ث ر",
+        "masdar": "کثرت",
+        "translation": "زیادہ ہونا",
+        "mustamalat": "کثرت، کثیر، اکثر"
+    },
+    {
+        "root": "ک ث ف",
+        "masdar": "کثافت",
+        "translation": "گاڑھا ہونا",
+        "mustamalat": "کثافت، کثیف"
+    },
+    {
+        "root": "ک ح ل",
+        "masdar": "کحل",
+        "translation": "سرمہ ڈالنا",
+        "mustamalat": "کحل، کحلی"
+    },
+    {
+        "root": "ک د ر",
+        "masdar": "کدر",
+        "translation": "گدلا ہونا",
+        "mustamalat": "کدورت، مکدر"
+    },
+    {
+        "root": "ک ذ ب",
+        "masdar": "کذب",
+        "translation": "جھوٹ بولنا",
+        "mustamalat": "کذب، کاذب، تکذیب"
+    },
+    {
+        "root": "ک ر ب",
+        "masdar": "کرب",
+        "translation": "بے چین ہونا",
+        "mustamalat": "کرب"
+    },
+    {
+        "root": "ک ر م",
+        "masdar": "کرم",
+        "translation": "مہربانی کرنا",
+        "mustamalat": "کرم، کریم، مکرم، تکریم"
+    },
+    {
+        "root": "ک ر ہ",
+        "masdar": "کراہت",
+        "translation": "ناپسند کرنا",
+        "mustamalat": "کراہت، مکروہ"
+    },
+    {
+        "root": "ک س ب",
+        "masdar": "کسب",
+        "translation": "کمانا",
+        "mustamalat": "کسب، اکتساب"
+    },
+    {
+        "root": "ک س د",
+        "masdar": "کساد",
+        "translation": "بازار مندا ہونا",
+        "mustamalat": "کساد، کساد بازاری"
+    },
+    {
+        "root": "ک س ر",
+        "masdar": "کسر",
+        "translation": "توڑنا",
+        "mustamalat": "کسر، انکسار، مکسور"
+    },
+    {
+        "root": "ک س ف",
+        "masdar": "کسوف",
+        "translation": "گرہن لگنا",
+        "mustamalat": "کسوف"
+    },
+    {
+        "root": "ک س ل",
+        "masdar": "کسل",
+        "translation": "سستی کرنا",
+        "mustamalat": "کسل، کسلمند"
+    },
+    {
+        "root": "ک ش ف",
+        "masdar": "کشف",
+        "translation": "کھولنا",
+        "mustamalat": "کشف، کاشف، انکشاف"
+    },
+    {
+        "root": "ک ظ م",
+        "masdar": "کظم",
+        "translation": "روکنا",
+        "mustamalat": "کاظم، کظم"
+    },
+    {
+        "root": "ک ع ب",
+        "masdar": "کعب",
+        "translation": "ابھرنا",
+        "mustamalat": "کعبہ، مکعب"
+    },
+    {
+        "root": "ک ف ر",
+        "masdar": "کفر",
+        "translation": "انکار کرنا",
+        "mustamalat": "کفر، کافر، تکفیر"
+    },
+    {
+        "root": "ک ف ف",
+        "masdar": "کف",
+        "translation": "روکنا",
+        "mustamalat": "کف، مکفوف"
+    },
+    {
+        "root": "ک ف ل",
+        "masdar": "کفالت",
+        "translation": "ذمہ داری لینا",
+        "mustamalat": "کفالت، کفیل، متکفل"
+    },
+    {
+        "root": "ک ف ن",
+        "masdar": "کفن",
+        "translation": "کفن پہنانا",
+        "mustamalat": "کفن، تکفین"
+    },
+    {
+        "root": "ک ل ح",
+        "masdar": "کلوح",
+        "translation": "تیوری چڑھانا",
+        "mustamalat": "کالح"
+    },
+    {
+        "root": "ک ل س",
+        "masdar": "کلس",
+        "translation": "چونا لگانا",
+        "mustamalat": "کلسیم"
+    },
+    {
+        "root": "ک ل ف",
+        "masdar": "تکلف",
+        "translation": "زحمت کرنا",
+        "mustamalat": "تکلف، مکلف"
+    },
+    {
+        "root": "ک ل ل",
+        "masdar": "کلت",
+        "translation": "تھکنا",
+        "mustamalat": "کلیل"
+    },
+    {
+        "root": "ک ل م",
+        "masdar": "کلام",
+        "translation": "زخمی کرنا یا بولنا",
+        "mustamalat": "کلام، کلمہ، متکلم"
+    },
+    {
+        "root": "ک م د",
+        "masdar": "کمد",
+        "translation": "غمگین ہونا",
+        "mustamalat": "کمد"
+    },
+    {
+        "root": "ک م ل",
+        "masdar": "کمال",
+        "translation": "پورا ہونا",
+        "mustamalat": "کمال، کامل، مکمل"
+    },
+    {
+        "root": "ک م ن",
+        "masdar": "کمون",
+        "translation": "چھپنا",
+        "mustamalat": "کمین، کمین گاہ"
+    },
+    {
+        "root": "ک ن ز",
+        "masdar": "کنز",
+        "translation": "خزانہ جمع کرنا",
+        "mustamalat": "کنز، کنوز"
+    },
+    {
+        "root": "ک ن س",
+        "masdar": "کنس",
+        "translation": "جھاڑو دینا",
+        "mustamalat": "کنایس"
+    },
+    {
+        "root": "ک ہ ف",
+        "masdar": "کہف",
+        "translation": "پناہ لینا",
+        "mustamalat": "کہف"
+    },
+    {
+        "root": "ل ب ث",
+        "masdar": "لبث",
+        "translation": "ٹھہرنا",
+        "mustamalat": "لبث"
+    },
+    {
+        "root": "ل ب س",
+        "masdar": "لبس",
+        "translation": "پہننا",
+        "mustamalat": "لباس، ملبوس"
+    },
+    {
+        "root": "ل ح د",
+        "masdar": "لحد",
+        "translation": "ٹیڑھا ہونا",
+        "mustamalat": "لحد، ملحد، الحاد"
+    },
+    {
+        "root": "ل ح ظ",
+        "masdar": "لحاظ",
+        "translation": "دیکھنا",
+        "mustamalat": "لحاظ، ملحوظ"
+    },
+    {
+        "root": "ل ح ق",
+        "masdar": "لحاق",
+        "translation": "ملنا",
+        "mustamalat": "لاحق، ملحق"
+    },
+    {
+        "root": "ل ح م",
+        "masdar": "لحم",
+        "translation": "گوشت ہونا / جوڑنا",
+        "mustamalat": "لحم، ملحم، الحام"
+    },
+    {
+        "root": "ل ح ن",
+        "masdar": "لحن",
+        "translation": "ترنم سے پڑھنا",
+        "mustamalat": "لحن، الحان"
+    },
+    {
+        "root": "ل ذ ذ",
+        "masdar": "لذت",
+        "translation": "مزے دار ہونا",
+        "mustamalat": "لذیذ، لذت"
+    },
+    {
+        "root": "ل ز ج",
+        "masdar": "لزوجت",
+        "translation": "لیس دار ہونا",
+        "mustamalat": "لزوجت، لزج"
+    },
+    {
+        "root": "ل ز م",
+        "masdar": "لزوم",
+        "translation": "ضروری ہونا",
+        "mustamalat": "لازم، ملزوم، التزام"
+    },
+    {
+        "root": "ل س ن",
+        "masdar": "لسان",
+        "translation": "بولنا",
+        "mustamalat": "لسان، لسانیات"
+    },
+    {
+        "root": "ل ص ق",
+        "masdar": "لصق",
+        "translation": "چپکنا",
+        "mustamalat": "الصاق، ملصق"
+    },
+    {
+        "root": "ل ط خ",
+        "masdar": "لطخ",
+        "translation": "آلودہ کرنا",
+        "mustamalat": "تلطیخ"
+    },
+    {
+        "root": "ل ط ف",
+        "masdar": "لطف",
+        "translation": "مہربانی کرنا",
+        "mustamalat": "لطف، لطیف، الطاف"
+    },
+    {
+        "root": "ل ط م",
+        "masdar": "لطم",
+        "translation": "طمانچہ مارنا",
+        "mustamalat": "لطمہ، لطمات"
+    },
+    {
+        "root": "ل ع ب",
+        "masdar": "لعب",
+        "translation": "کھیلنا",
+        "mustamalat": "لعب، ملعب"
+    },
+    {
+        "root": "ل ع ن",
+        "masdar": "لعنت",
+        "translation": "دھتکارنا",
+        "mustamalat": "لعنت، ملعون"
+    },
+    {
+        "root": "ل غ ط",
+        "masdar": "لغط",
+        "translation": "شور مچانا",
+        "mustamalat": "لغت، لغوی، لغویات"
+    },
+    {
+        "root": "ل ف ت",
+        "masdar": "لفت",
+        "translation": "مڑنا",
+        "mustamalat": "التفات، ملتفت"
+    },
+    {
+        "root": "ل ف ظ",
+        "masdar": "لفظ",
+        "translation": "بولنا",
+        "mustamalat": "لفظ، تلفظ، الفاظ"
+    },
+    {
+        "root": "ل ف ق",
+        "masdar": "لفق",
+        "translation": "جوڑنا",
+        "mustamalat": "تلفیق، ملفق"
+    },
+    {
+        "root": "ل ق ب",
+        "masdar": "لقب",
+        "translation": "نام دینا",
+        "mustamalat": "لقب، القاب، ملقب"
+    },
+    {
+        "root": "ل ق ط",
+        "masdar": "لقط",
+        "translation": "چننا",
+        "mustamalat": "لقطہ، لقیط، لقطات"
+    },
+    {
+        "root": "ل ق ن",
+        "masdar": "لقن",
+        "translation": "سکھانا",
+        "mustamalat": "تلقین، ملقن"
+    },
+    {
+        "root": "ل م ح",
+        "masdar": "لمح",
+        "translation": "چمکنا یا دیکھنا",
+        "mustamalat": "لمحہ، تلمیح"
+    },
+    {
+        "root": "ل م ز",
+        "masdar": "لمز",
+        "translation": "طعنہ دینا",
+        "mustamalat": "لمز، لمزہ"
+    },
+    {
+        "root": "ل م س",
+        "masdar": "لمس",
+        "translation": "چھونا",
+        "mustamalat": "لمس"
+    },
+    {
+        "root": "ل م ع",
+        "masdar": "لمع",
+        "translation": "چمکنا",
+        "mustamalat": "لمعہ، ملمع"
+    },
+    {
+        "root": "ل ہ ب",
+        "masdar": "لہب",
+        "translation": "بھڑکنا",
+        "mustamalat": "لہب، ملہب"
+    },
+    {
+        "root": "ل ہ ث",
+        "masdar": "لہث",
+        "translation": "ہانپنا",
+        "mustamalat": "لہث"
+    },
+    {
+        "root": "ل ہ ج",
+        "masdar": "لہج",
+        "translation": "بولنا",
+        "mustamalat": "لہجہ"
+    },
+    {
+        "root": "ل ہ ف",
+        "masdar": "لہف",
+        "translation": "افسوس کرنا",
+        "mustamalat": "تلہف، ملوف"
+    },
+    {
+        "root": "ل ہ م",
+        "masdar": "لہام",
+        "translation": "نگل لینا",
+        "mustamalat": "الہام"
+    },
+    {
+        "root": "م ث ل",
+        "masdar": "مثل",
+        "translation": "مثال دینا",
+        "mustamalat": "مثال، تمثیل، ممثل"
+    },
+    {
+        "root": "م ج د",
+        "masdar": "مجد",
+        "translation": "بزرگی پانا",
+        "mustamalat": "مجد، مجید، امجد"
+    },
+    {
+        "root": "م ح ص",
+        "masdar": "محص",
+        "translation": "خالص کرنا",
+        "mustamalat": "تمحیص"
+    },
+    {
+        "root": "م ح ض",
+        "masdar": "محض",
+        "translation": "خالص ہونا",
+        "mustamalat": "محض"
+    },
+    {
+        "root": "م ح ق",
+        "masdar": "محق",
+        "translation": "مٹانا",
+        "mustamalat": "محق"
+    },
+    {
+        "root": "م ح ک",
+        "masdar": "محک",
+        "translation": "پرکھنا",
+        "mustamalat": "محک"
+    },
+    {
+        "root": "م ح ن",
+        "masdar": "محن",
+        "translation": "آزمانا",
+        "mustamalat": "محنت، امتحان"
+    },
+    {
+        "root": "م خ ص",
+        "masdar": "مخص",
+        "translation": "خالص کرنا",
+        "mustamalat": "تمخیص"
+    },
+    {
+        "root": "م خ ض",
+        "masdar": "مخض",
+        "translation": "بلونا / ہلانا",
+        "mustamalat": "مخض، تمحیص"
+    },
+    {
+        "root": "م د ح",
+        "masdar": "مدح",
+        "translation": "تعریف کرنا",
+        "mustamalat": "مدح، مداح، ممدوح"
+    },
+    {
+        "root": "م د د",
+        "masdar": "مدد",
+        "translation": "پھیلانا یا مدد کرنا",
+        "mustamalat": "مدد، ممد، امداد"
+    },
+    {
+        "root": "م د ن",
+        "masdar": "مدن",
+        "translation": "شہر بسانا",
+        "mustamalat": "مدینہ، تمدن، مدنی، تمدنی"
+    },
+    {
+        "root": "م ر ح",
+        "masdar": "مرح",
+        "translation": "اترانا",
+        "mustamalat": "مرح، مروح"
+    },
+    {
+        "root": "م ر د",
+        "masdar": "مرد",
+        "translation": "سرکش ہونا",
+        "mustamalat": "تمرد، متمرد"
+    },
+    {
+        "root": "م ر ر",
+        "masdar": "مرور",
+        "translation": "گزرنا",
+        "mustamalat": "مرور، مکرر"
+    },
+    {
+        "root": "م ر ض",
+        "masdar": "مرض",
+        "translation": "بیمار ہونا",
+        "mustamalat": "مرض، مریض"
+    },
+    {
+        "root": "م ر ط",
+        "masdar": "مرط",
+        "translation": "اکھیڑنا",
+        "mustamalat": "ممرط"
+    },
+    {
+        "root": "م ز ج",
+        "masdar": "مزاج",
+        "translation": "ملانا",
+        "mustamalat": "مزاج، ممتزج"
+    },
+    {
+        "root": "م ز ح",
+        "masdar": "مزاح",
+        "translation": "مذاق کرنا",
+        "mustamalat": "مزاح، مزارح"
+    },
+    {
+        "root": "م س ح",
+        "masdar": "مسح",
+        "translation": "ہاتھ پھیرنا",
+        "mustamalat": "مسح، مسیح"
+    },
+    {
+        "root": "م س خ",
+        "masdar": "مسخ",
+        "translation": "صورت بگاڑنا",
+        "mustamalat": "مسخ"
+    },
+    {
+        "root": "م س س",
+        "masdar": "مس",
+        "translation": "چھونا",
+        "mustamalat": "مس، مماس"
+    },
+    {
+        "root": "م س ک",
+        "masdar": "مسک",
+        "translation": "پکڑنا",
+        "mustamalat": "مسک، متمسک، امساک"
+    },
+    {
+        "root": "م ش ج",
+        "masdar": "مشج",
+        "translation": "ملانا",
+        "mustamalat": "امشاج"
+    },
+    {
+        "root": "م ش ق",
+        "masdar": "مشق",
+        "translation": "بار بار کرنا",
+        "mustamalat": "مشق، ممشوق"
+    },
+    {
+        "root": "م ص ص",
+        "masdar": "مص",
+        "translation": "چوسنا",
+        "mustamalat": "مص، امتصاص"
+    },
+    {
+        "root": "م ض غ",
+        "masdar": "مضغ",
+        "translation": "چبانا",
+        "mustamalat": "مضغ، مضغہ"
+    },
+    {
+        "root": "م ط ر",
+        "masdar": "مطر",
+        "translation": "بارش ہونا",
+        "mustamalat": "مطر، امطار"
+    },
+    {
+        "root": "م ط ل",
+        "masdar": "مطل",
+        "translation": "ٹال مٹول کرنا",
+        "mustamalat": "تمطل"
+    },
+    {
+        "root": "م ع د",
+        "masdar": "معد",
+        "translation": "کھینچنا",
+        "mustamalat": "معدہ"
+    },
+    {
+        "root": "م ک ث",
+        "masdar": "مکث",
+        "translation": "ٹھہرنا",
+        "mustamalat": "مکث"
+    },
+    {
+        "root": "م ک ر",
+        "masdar": "مکر",
+        "translation": "فریب دینا",
+        "mustamalat": "مکر، مکار"
+    },
+    {
+        "root": "م ک ن",
+        "masdar": "مکانت",
+        "translation": "جگہ پکڑنا",
+        "mustamalat": "مکان، تمکن، ممکن"
+    },
+    {
+        "root": "م ل ح",
+        "masdar": "ملح",
+        "translation": "نمکین یا خوبصورت ہونا",
+        "mustamalat": "ملیح، ملوحت"
+    },
+    {
+        "root": "م ل س",
+        "masdar": "ملس",
+        "translation": "ہموار ہونا",
+        "mustamalat": "املس"
+    },
+    {
+        "root": "م ل ق",
+        "masdar": "ملق",
+        "translation": "چاپلوسی کرنا",
+        "mustamalat": "تملق"
+    },
+    {
+        "root": "م ل ک",
+        "masdar": "ملک",
+        "translation": "مالک ہونا",
+        "mustamalat": "مالک، مملکت، ملکیت"
+    },
+    {
+        "root": "م ن ح",
+        "masdar": "منح",
+        "translation": "عطا کرنا",
+        "mustamalat": "منح"
+    },
+    {
+        "root": "م ن ع",
+        "masdar": "منع",
+        "translation": "روکنا",
+        "mustamalat": "منع، مانع، ممنوع"
+    },
+    {
+        "root": "م ہ د",
+        "masdar": "مہد",
+        "translation": "بچھونا بچھانا",
+        "mustamalat": "مہد، تمہید، متمہد"
+    },
+    {
+        "root": "م ہ ر",
+        "masdar": "مہارت",
+        "translation": "ماہر ہونا",
+        "mustamalat": "ماہر، مہارت، مہر"
+    },
+    {
+        "root": "م ہ ل",
+        "masdar": "مہل",
+        "translation": "مہلت دینا",
+        "mustamalat": "مہلت، مہل"
+    },
+    {
+        "root": "ن ب ت",
+        "masdar": "نبات",
+        "translation": "اگنا",
+        "mustamalat": "نبات، نباتات"
+    },
+    {
+        "root": "ن ب ر",
+        "masdar": "نبر",
+        "translation": "بلند کرنا",
+        "mustamalat": "منبر"
+    },
+    {
+        "root": "ن ب ش",
+        "masdar": "نبش",
+        "translation": "کھودنا",
+        "mustamalat": "نبش، نباش"
+    },
+    {
+        "root": "ن ب ض",
+        "masdar": "نبض",
+        "translation": "دھڑکنا",
+        "mustamalat": "نبض"
+    },
+    {
+        "root": "ن ب ط",
+        "masdar": "نبط",
+        "translation": "پانی نکالنا",
+        "mustamalat": "استنباط"
+    },
+    {
+        "root": "ن ب ع",
+        "masdar": "نبوع",
+        "translation": "پھوٹنا",
+        "mustamalat": "منبع"
+    },
+    {
+        "root": "ن ب ل",
+        "masdar": "نبل",
+        "translation": "شریف ہونا",
+        "mustamalat": "نبیل"
+    },
+    {
+        "root": "ن ب ہ",
+        "masdar": "نبہ",
+        "translation": "خبردار کرنا",
+        "mustamalat": "تنبیہ، منتبہ"
+    },
+    {
+        "root": "ن ت ج",
+        "masdar": "نتج",
+        "translation": "نتیجہ نکلنا",
+        "mustamalat": "نتیجہ، نتائج، استنتاج"
+    },
+    {
+        "root": "ن ت ق",
+        "masdar": "نتق",
+        "translation": "ہلانا / ابھارنا",
+        "mustamalat": "نتق"
+    },
+    {
+        "root": "ن ث ر",
+        "masdar": "نثر",
+        "translation": "بکھیرنا",
+        "mustamalat": "نثر، نثری، نثار، منتشر"
+    },
+    {
+        "root": "ن ج ب",
+        "masdar": "نجابت",
+        "translation": "شریف ہونا",
+        "mustamalat": "نجیب، نجباء"
+    },
+    {
+        "root": "ن ج ح",
+        "masdar": "نجاح",
+        "translation": "کامیاب ہونا",
+        "mustamalat": "نجاح، ناجح"
+    },
+    {
+        "root": "ن ج د",
+        "masdar": "نجد",
+        "translation": "مدد کرنا",
+        "mustamalat": "نجد"
+    },
+    {
+        "root": "ن ج س",
+        "masdar": "نجاست",
+        "translation": "ناپاک ہونا",
+        "mustamalat": "نجس، نجاست"
+    },
+    {
+        "root": "ن ج ف",
+        "masdar": "نجف",
+        "translation": "ٹیلہ ہونا",
+        "mustamalat": "نجف"
+    },
+    {
+        "root": "ن ج ل",
+        "masdar": "نجل",
+        "translation": "پیدا کرنا",
+        "mustamalat": "نجل"
+    },
+    {
+        "root": "ن ج م",
+        "masdar": "نجوم",
+        "translation": "ظاہر ہونا",
+        "mustamalat": "نجم، نجوم، منجم"
+    },
+    {
+        "root": "ن ح ب",
+        "masdar": "نحب",
+        "translation": "رونا",
+        "mustamalat": "نحب"
+    },
+    {
+        "root": "ن ح ت",
+        "masdar": "نحت",
+        "translation": "تراشنا",
+        "mustamalat": "نحت، ناحت"
+    },
+    {
+        "root": "ن ح ر",
+        "masdar": "نحر",
+        "translation": "قربان کرنا",
+        "mustamalat": "منحر"
+    },
+    {
+        "root": "ن ح س",
+        "masdar": "نحس",
+        "translation": "منحوس ہونا",
+        "mustamalat": "نحس، نحوست"
+    },
+    {
+        "root": "ن ح ل",
+        "masdar": "نحل",
+        "translation": "دبلا ہونا",
+        "mustamalat": "نحل، نحیف"
+    },
+    {
+        "root": "ن خ ب",
+        "masdar": "نخب",
+        "translation": "چننا",
+        "mustamalat": "انتخاب، منتخب"
+    },
+    {
+        "root": "ن خ ل",
+        "masdar": "نخل",
+        "translation": "چھاننا",
+        "mustamalat": "نخل"
+    },
+    {
+        "root": "ن د ب",
+        "masdar": "ندب",
+        "translation": "بلانا",
+        "mustamalat": "مندوب"
+    },
+    {
+        "root": "ن د ر",
+        "masdar": "ندرت",
+        "translation": "انوکھا ہونا",
+        "mustamalat": "نادر، ندرت"
+    },
+    {
+        "root": "ن د م",
+        "masdar": "ندامت",
+        "translation": "شرمندہ ہونا",
+        "mustamalat": "ندامت، نادم"
+    },
+    {
+        "root": "ن ذ ر",
+        "masdar": "نذر",
+        "translation": "منت ماننا",
+        "mustamalat": "نذر، نذرانہ"
+    },
+    {
+        "root": "ن ز ح",
+        "masdar": "نزوح",
+        "translation": "خارج کرنا",
+        "mustamalat": "نزوح"
+    },
+    {
+        "root": "ن ز ع",
+        "masdar": "نزع",
+        "translation": "جان نکلنا",
+        "mustamalat": "نزع، متنازع"
+    },
+    {
+        "root": "ن ز ف",
+        "masdar": "نزف",
+        "translation": "بہہ جانا",
+        "mustamalat": "نزف"
+    },
+    {
+        "root": "ن ز ل",
+        "masdar": "نزول",
+        "translation": "اترنا",
+        "mustamalat": "نزول، نازل، منزل"
+    },
+    {
+        "root": "ن ز ہ",
+        "masdar": "نزہت",
+        "translation": "پاک ہونا",
+        "mustamalat": "نزهت، تنزیہ"
+    },
+    {
+        "root": "ن س ب",
+        "masdar": "نسب",
+        "translation": "تعلق ہونا",
+        "mustamalat": "نسب، منسوب، مناسبت"
+    },
+    {
+        "root": "ن س ج",
+        "masdar": "نسج",
+        "translation": "بننا",
+        "mustamalat": "منسوج"
+    },
+    {
+        "root": "ن س خ",
+        "masdar": "نسخ",
+        "translation": "منسوخ کرنا",
+        "mustamalat": "نسخ، منسوخ، تنسیخ"
+    },
+    {
+        "root": "ن س ر",
+        "masdar": "نسر",
+        "translation": "نوچنا",
+        "mustamalat": "نسر"
+    },
+    {
+        "root": "ن س ف",
+        "masdar": "نسف",
+        "translation": "اڑانا",
+        "mustamalat": "نسف"
+    },
+    {
+        "root": "ن س ق",
+        "masdar": "نسق",
+        "translation": "ترتیب دینا",
+        "mustamalat": "نسق، تنسیق، منتظم"
+    },
+    {
+        "root": "ن س ک",
+        "masdar": "نسک",
+        "translation": "عبادت کرنا",
+        "mustamalat": "مناسک، منسک"
+    },
+    {
+        "root": "ن س ل",
+        "masdar": "نسل",
+        "translation": "اولاد ہونا",
+        "mustamalat": "نسل، تناسل، نسل کشی"
+    },
+    {
+        "root": "ن س م",
+        "masdar": "نسم",
+        "translation": "ہوا چلنا",
+        "mustamalat": "نسیم"
+    },
+    {
+        "root": "ن ش د",
+        "masdar": "نشد",
+        "translation": "پکارنا",
+        "mustamalat": "منشد"
+    },
+    {
+        "root": "ن ش ر",
+        "masdar": "نشر",
+        "translation": "پھیلانا",
+        "mustamalat": "نشر، ناشر، منشور"
+    },
+    {
+        "root": "ن ش ز",
+        "masdar": "نشوز",
+        "translation": "بلند ہونا یا نافرمانی کرنا",
+        "mustamalat": "نشوز"
+    },
+    {
+        "root": "ن ش ط",
+        "masdar": "نشاط",
+        "translation": "چاق و چوبند ہونا",
+        "mustamalat": "نشاط، منشط"
+    },
+    {
+        "root": "ن ش ف",
+        "masdar": "نشف",
+        "translation": "جذب کرنا",
+        "mustamalat": "نشف"
+    },
+    {
+        "root": "ن ص ب",
+        "masdar": "نصب",
+        "translation": "گاڑنا",
+        "mustamalat": "نصب، منصب"
+    },
+    {
+        "root": "ن ص ح",
+        "masdar": "نصح",
+        "translation": "خیرخواہی کرنا",
+        "mustamalat": "نصح، ناصح، نصیحت"
+    },
+    {
+        "root": "ن ص ر",
+        "masdar": "نصر",
+        "translation": "مدد کرنا",
+        "mustamalat": "نصرت، ناصر، منصور"
+    },
+    {
+        "root": "ن ص ص",
+        "masdar": "نص",
+        "translation": "واضح کرنا",
+        "mustamalat": "نص، نصوص، منصوص"
+    },
+    {
+        "root": "ن ص ف",
+        "masdar": "نصف",
+        "translation": "آدھا کرنا",
+        "mustamalat": "نصف، منصف، انصاف"
+    },
+    {
+        "root": "ن ص ل",
+        "masdar": "نصل",
+        "translation": "نکلنا",
+        "mustamalat": "نصل"
+    },
+    {
+        "root": "ن ض ب",
+        "masdar": "نضوب",
+        "translation": "خشک ہونا",
+        "mustamalat": "نضوب"
+    },
+    {
+        "root": "ن ض ج",
+        "masdar": "نضج",
+        "translation": "پکنا",
+        "mustamalat": "نضج، منضج"
+    },
+    {
+        "root": "ن ض ر",
+        "masdar": "نضارت",
+        "translation": "ترو تازہ ہونا",
+        "mustamalat": "نضارت، نضر"
+    },
+    {
+        "root": "ن ض ل",
+        "masdar": "نضال",
+        "translation": "مقابلہ کرنا",
+        "mustamalat": "نضال"
+    },
+    {
+        "root": "ن ط ح",
+        "masdar": "نطح",
+        "translation": "ٹکر مارنا",
+        "mustamalat": "نطاح"
+    },
+    {
+        "root": "ن ط ر",
+        "masdar": "نطر",
+        "translation": "حفاظت کرنا",
+        "mustamalat": "ناطور"
+    },
+    {
+        "root": "ن ط ق",
+        "masdar": "نطق",
+        "translation": "بولنا",
+        "mustamalat": "نطق، ناطق، منطق"
+    },
+    {
+        "root": "ن ظ ر",
+        "masdar": "نظر",
+        "translation": "دیکھنا",
+        "mustamalat": "منظر، نظارہ، ناظر، منتظر، تنظیر"
+    },
+    {
+        "root": "ن ظ ف",
+        "masdar": "نظافت",
+        "translation": "صاف ہونا",
+        "mustamalat": "نظافت، تنظیف"
+    },
+    {
+        "root": "ن ظ م",
+        "masdar": "نظم",
+        "translation": "ترتیب دینا",
+        "mustamalat": "نظم، نظام، ناظم، منظوم، تنظیم"
+    },
+    {
+        "root": "ن ع ت",
+        "masdar": "نعت",
+        "translation": "خوبی بتانا",
+        "mustamalat": "نعت"
+    },
+    {
+        "root": "ن ع ش",
+        "masdar": "نعش",
+        "translation": "اٹھانا",
+        "mustamalat": "نعش، ناش"
+    },
+    {
+        "root": "ن ع ل",
+        "masdar": "نعل",
+        "translation": "جوتا پہننا",
+        "mustamalat": "نعلین"
+    },
+    {
+        "root": "ن ع م",
+        "masdar": "نعم",
+        "translation": "خوشحال ہونا",
+        "mustamalat": "نعمت، انعام، منعم"
+    },
+    {
+        "root": "ن غ م",
+        "masdar": "نغم",
+        "translation": "گنگنانا",
+        "mustamalat": "نغمہ"
+    },
+    {
+        "root": "ن ف ج",
+        "masdar": "نفج",
+        "translation": "فخر کرنا",
+        "mustamalat": "منفج"
+    },
+    {
+        "root": "ن ف خ",
+        "masdar": "نفخ",
+        "translation": "پھونکنا",
+        "mustamalat": "نفخ، نفاخ"
+    },
+    {
+        "root": "ن ف ذ",
+        "masdar": "نفاذ",
+        "translation": "جاری ہونا",
+        "mustamalat": "نافذ، نفاذ، منفذ"
+    },
+    {
+        "root": "ن ف ر",
+        "masdar": "نفر",
+        "translation": "نفرت کرنا",
+        "mustamalat": "نفرت، متنفر، نفیر"
+    },
+    {
+        "root": "ن ف س",
+        "masdar": "نفس",
+        "translation": "سانس لینا",
+        "mustamalat": "نفس، نفیس، تنفس، نفسیاتی"
+    },
+    {
+        "root": "ن ف ش",
+        "masdar": "نفش",
+        "translation": "بکھیرنا",
+        "mustamalat": "منفش"
+    },
+    {
+        "root": "ن ف ط",
+        "masdar": "نفط",
+        "translation": "تیل ہونا",
+        "mustamalat": "نفط"
+    },
+    {
+        "root": "ن ف ع",
+        "masdar": "نفع",
+        "translation": "فائدہ پہنچانا",
+        "mustamalat": "نفع، نافع، منافع"
+    },
+    {
+        "root": "ن ف ق",
+        "masdar": "نفاق",
+        "translation": "خرچ کرنا / منافقت کرنا",
+        "mustamalat": "نفاق، منافق، انفاق"
+    },
+    {
+        "root": "ن ف ل",
+        "masdar": "نفل",
+        "translation": "زائد ہونا",
+        "mustamalat": "نفل، نوافل"
+    },
+    {
+        "root": "ن ق ب",
+        "masdar": "نقب",
+        "translation": "سوراخ کرنا",
+        "mustamalat": "نقب، نقاب، منقب"
+    },
+    {
+        "root": "ن ق د",
+        "masdar": "نقد",
+        "translation": "پرکھنا / قیمت دینا",
+        "mustamalat": "نقد، نقدی، تنقید، نقاد"
+    },
+    {
+        "root": "ن ق ر",
+        "masdar": "نقر",
+        "translation": "ٹھوکر مارنا",
+        "mustamalat": "نقر، نقارہ، منقور"
+    },
+    {
+        "root": "ن ق ش",
+        "masdar": "نقش",
+        "translation": "کھودنا",
+        "mustamalat": "نقش، نقاش، نقاشی، منقش"
+    },
+    {
+        "root": "ن ق ص",
+        "masdar": "نقص",
+        "translation": "کم ہونا",
+        "mustamalat": "نقص، نقصان، ناقص"
+    },
+    {
+        "root": "ن ق ض",
+        "masdar": "نقض",
+        "translation": "توڑنا",
+        "mustamalat": "نقض، تناقض"
+    },
+    {
+        "root": "ن ق ط",
+        "masdar": "نقط",
+        "translation": "نقطہ لگانا",
+        "mustamalat": "نقطہ، نقاط"
+    },
+    {
+        "root": "ن ق ل",
+        "masdar": "نقل",
+        "translation": "منتقل کرنا",
+        "mustamalat": "نقل، منقول، انتقال، نقال"
+    },
+    {
+        "root": "ن ق م",
+        "masdar": "نقم",
+        "translation": "بدلہ لینا",
+        "mustamalat": "انتقام، منتقم"
+    },
+    {
+        "root": "ن ک ت",
+        "masdar": "نکت",
+        "translation": "نشان لگانا",
+        "mustamalat": "نکتہ، نکات"
+    },
+    {
+        "root": "ن ک ح",
+        "masdar": "نکاح",
+        "translation": "نکاح کرنا",
+        "mustamalat": "نکاح، منکوحہ"
+    },
+    {
+        "root": "ن ک ر",
+        "masdar": "نکر",
+        "translation": "نہ پہچاننا",
+        "mustamalat": "نکرہ، منکر، انکار"
+    },
+    {
+        "root": "ن ک س",
+        "masdar": "نکس",
+        "translation": "اوندھا کرنا",
+        "mustamalat": "نکس، معکوس، انتکاس"
+    },
+    {
+        "root": "ن ک ل",
+        "masdar": "نکال",
+        "translation": "سزا دینا",
+        "mustamalat": "نکال، تنکیل"
+    },
+    {
+        "root": "ن م ق",
+        "masdar": "نمق",
+        "translation": "سجانا",
+        "mustamalat": "منمق"
+    },
+    {
+        "root": "ن ہ ب",
+        "masdar": "نہب",
+        "translation": "لوٹنا",
+        "mustamalat": "نہب"
+    },
+    {
+        "root": "ن ہ ج",
+        "masdar": "نہج",
+        "translation": "راستہ بنانا",
+        "mustamalat": "منہج، نہج"
+    },
+    {
+        "root": "ن ہ ر",
+        "masdar": "نہر",
+        "translation": "بہنا / جھڑکنا",
+        "mustamalat": "نہر، انہار"
+    },
+    {
+        "root": "ن ہ ض",
+        "masdar": "نہض",
+        "translation": "اٹھ کھڑے ہونا",
+        "mustamalat": "نہضت"
+    },
+    {
+        "root": "و ر د",
+        "masdar": "ورود",
+        "translation": "آنا",
+        "mustamalat": "وارد، ورود، واردات"
+    },
+    {
+        "root": "و ز ر",
+        "masdar": "وزر",
+        "translation": "بوجھ اٹھانا",
+        "mustamalat": "وزیر، وزارت، وزر"
+    },
+    {
+        "root": "و ص ف",
+        "masdar": "وصف",
+        "translation": "خوبی بتانا",
+        "mustamalat": "وصف، اوصاف، موصوف"
+    },
+    {
+        "root": "و ص ل",
+        "masdar": "وصل",
+        "translation": "ملنا",
+        "mustamalat": "وصل، وصال، موصل، وصول"
+    },
+    {
+        "root": "و ض ع",
+        "masdar": "وضع",
+        "translation": "رکھنا",
+        "mustamalat": "وضع، واضع، موضوع"
+    },
+    {
+        "root": "و ع ظ",
+        "masdar": "وعظ",
+        "translation": "نصیحت کرنا",
+        "mustamalat": "وعظ، واعظ"
+    },
+    {
+        "root": "و ف ق",
+        "masdar": "وفق",
+        "translation": "موافق ہونا",
+        "mustamalat": "توفیق، موافق، وفق"
+    },
+    {
+        "root": "و ل د",
+        "masdar": "ولادت",
+        "translation": "پیدا کرنا",
+        "mustamalat": "والد، ولادت، مولود"
+    },
+    {
+        "root": "و ہ م",
+        "masdar": "وہم",
+        "translation": "خیال کرنا",
+        "mustamalat": "وہم، موہوم"
+    },
+    {
+        "root": "ہ ت ف",
+        "masdar": "ہتف",
+        "translation": "پکارنا",
+        "mustamalat": "ہاتف"
+    },
+    {
+        "root": "ہ ج ر",
+        "masdar": "ہجر",
+        "translation": "جدا ہونا",
+        "mustamalat": "ہجرت، مہاجر، ہجر"
+    },
+    {
+        "root": "ہ ج م",
+        "masdar": "ہجوم",
+        "translation": "حملہ کرنا",
+        "mustamalat": "ہجوم، مہجم"
+    },
+    {
+        "root": "ہ د م",
+        "masdar": "ہدم",
+        "translation": "گرانا",
+        "mustamalat": "ہدم، منہدم"
+    },
+    {
+        "root": "ہ ذ ب",
+        "masdar": "ہذب",
+        "translation": "درست کرنا",
+        "mustamalat": "تہذیب، مہذب"
+    },
+    {
+        "root": "ہ ز م",
+        "masdar": "ہزم",
+        "translation": "بھگانا",
+        "mustamalat": "ہزیمت، منہزم"
+    },
+    {
+        "root": "ہ ض م",
+        "masdar": "ہضم",
+        "translation": "پچانا",
+        "mustamalat": "ہضم، ہاضمہ"
+    },
+    {
+        "root": "ہ ط ل",
+        "masdar": "ہطل",
+        "translation": "برسنا",
+        "mustamalat": "ہطل"
+    },
+    {
+        "root": "ہ ل ک",
+        "masdar": "ہلاک",
+        "translation": "برباد ہونا",
+        "mustamalat": "ہلاک، ہلاکت، مہلک"
+    },
+    {
+        "root": "ہ م س",
+        "masdar": "ہمس",
+        "translation": "سرگوشی کرنا",
+        "mustamalat": "ہمس، ہامس"
+    },
+    {
+        "root": "ہ م م",
+        "masdar": "ہم",
+        "translation": "قصد کرنا",
+        "mustamalat": "ہمت، اہتمام، مہم"
+    },
+    {
+        "root": "ی ق ن",
+        "masdar": "یقین",
+        "translation": "جان لینا",
+        "mustamalat": "یقین، تیقن"
+    }
+]

@@ -1,0 +1,69 @@
+{
+  "start": {
+    "question": "آپ کیا چاہتے ہیں؟",
+    "options": [
+      {
+        "text": "مجھے مفت سیکھنا ہے",
+        "next": "free_items"
+      },
+      {
+        "text": "مجھے فیس والے کورسز اور سروسز دکھائیں",
+        "next": "paid_options"
+      }
+    ]
+  },
+  "paid_options": {
+    "question": "آپ کی دلچسپی کس میں ہے؟",
+    "options": [
+      {
+        "text": "مجھے خود سیکھنا ہے",
+        "next": "self_learning"
+      },
+      {
+        "text": "مجھے استاد سے سیکھنا ہے",
+        "next": "teacher_learning"
+      }
+    ]
+  },
+  "self_learning": {
+    "question": "آپ کا مطلوبہ طریقہ کار کیا ہے؟",
+    "options": [
+      {
+        "text": "مجھے اپنی پسند کے کچھ کورسز اور ٹولز درکار ہیں",
+        "result_sections": [
+          "پروڈکٹس",
+          "سروسز"
+        ]
+      },
+      {
+        "text": "مجھے تمام کورسز اور ٹولز درکار ہیں",
+        "result_sections": [
+          "بنڈلز"
+        ]
+      }
+    ]
+  },
+  "teacher_learning": {
+    "question": "کلاسز کا طریقہ کیا ہوگا؟",
+    "options": [
+      {
+        "text": "مجھے انفرادی طور پر سیکھنا ہے",
+        "result_whatsapp": "03332837628"
+      },
+      {
+        "text": "مجھے اجتماعی طور پر سیکھنا ہے",
+        "result_sections": [
+          "آن لائن درسگاہیں"
+        ]
+      }
+    ]
+  },
+  "free_items": {
+    "question": "مفت سیکشنز حاضر ہیں:",
+    "options": [],
+    "result_sections": [
+      "اہلِ قلم",
+      "مفت کورسز اور سروسز"
+    ]
+  }
+}

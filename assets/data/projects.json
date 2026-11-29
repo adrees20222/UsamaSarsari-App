@@ -1,0 +1,111 @@
+[
+  {
+    "section_title": "اہلِ قلم",
+    "items": [
+      {
+        "title": "اردوچہ",
+        "description": "اپنی یا کسی اور کی شعری یا نثری تحریریں پوسٹ کریں اور معیاری تحریروں کا مطالعہ کریں۔",
+        "link": "https://urducha.com/",
+        "icon": "📎"
+      },
+      {
+        "title": "تصانیفِ سَرسَری ",
+        "description": "محمد اسامہ سَرسَری کی تصنیفی اور تالیفی کاوشیں",
+        "link": "https://usamasarsari.com/books/",
+        "icon": "📚"
+      },
+      {
+        "title": "تحریراتِ سَرسَری ",
+        "description": "محمد اسامہ سَرسَری کی نثری کاوشیں",
+        "link": "https://usamasarsari.com/tahrirat-e-sarsari/",
+        "icon": "✍️"
+      },
+      {
+        "title": "کلامِ سَرسَری ",
+        "description": "محمد اسامہ سَرسَری کی شعری کاوشیں",
+        "link": "https://usamasarsari.com/diwan-e-sarsari/",
+        "icon": "💧"
+      }
+    ]
+  },
+  {
+    "section_title": "آن لائن درسگاہیں",
+    "items": [
+      {
+        "title": "شمس المکاتب درس نظامی",
+        "description": "اجتماعی کورسز کا آن لائن مدرسہ جہاں منظم انداز میں درس نظامی کی تعلیم دی جاتی ہے",
+        "link": "https://usamasarsari.com/shams-ul-makatib/dars-e-nizami/",
+        "icon": "🏫"
+      },
+      {
+        "title": "شمس المکاتب ویب گاہ",
+        "description": "انفرادی کورسز کا آن لائن مدرسہ، جہاں آپ اپنی سہولت کے مطابق مختلف علوم سیکھ  اور سکھا سکتے ہیں",
+        "link": "https://usamasarsari.com/shams-ul-makatib/",
+        "icon": "🧑‍🏫"
+      }
+    ]
+  },
+  {
+    "section_title": "بنڈلز",
+    "items": [
+      {
+        "title": "قرآن و عربی کورسز بنڈل",
+        "description": "محمد اسامہ سَرسَری کے قرآن کریم اور عربی زبان سے متعلق ویڈیو، آڈیو اور پی ڈی ایف کورسز اور ایپس، گیمز اور ٹولز کا لاجواب مجموعہ\n",
+        "link": "https://usamasarsari.com/offers/quran-and-arabic-bundle/",
+        "icon": "🕋"
+      },
+      {
+        "title": "زنبیلِ سَرسَری",
+        "description": "محمد اسامہ سَرسَری کی تمام پی ڈی ایف کتب، کورسز، ویڈیوز، ٹولز، گیمز اور ایپس ایک ساتھ خریدیں",
+        "link": "https://usamasarsari.com/offers/zambeel-sarsari",
+        "icon": "👜"
+      }
+    ]
+  },
+  {
+    "section_title": "سروسز",
+    "items": [
+      {
+        "title": "کتاب آنلائن",
+        "description": "یہ پلیٹ فارم آن لائن اساتذہ، مدرسین اور مصنفین کی درسی و تدریسی ضروریات کو مدنظر رکھ کر تیار کیا گیا ہے۔ اس پلیٹ فارم کی مدد سے آپ بغیر کوڈنگ کیے محض چند بٹن دبا کر اپنے تمام کورسز کی ویب سائٹ بنا سکتے ہیں، اپنے کورسز کو ایک منظم شکل دے کر فروخت کر سکتے ہیں اور اپنی محنت کو بآسانی آمدنی کا ذریعہ بنا سکتے ہیں۔",
+        "link": "https://kitab.online/",
+        "icon": "📚"
+      },
+      {
+        "title": "حساب کتاب ٹول",
+        "description": "اپنے کاروبار ، زکوۃ اور دیگر اخراجات وغیرہ کا مکمل حساب کتاب محفوظ رکھنے کا آن لائن سستا اور اچھا ٹول",
+        "link": "https://usamasarsari.com/tools/hisab-kitab/",
+        "icon": "🗓️ "
+      },
+      {
+        "title": "زنبیل ٹول",
+        "description": "کتابیں لکھنے، محفوظ رکھنے اور پی ڈی ایف بنانے کا آن لائن بہترین اور سستا ٹول",
+        "link": "https://usamasarsari.com/tools/zambeel/",
+        "icon": "📝"
+      }
+    ]
+  },
+  {
+    "section_title": " مفت کورسز اور سروسز",
+    "items": [
+      {
+        "title": "ایک ہزار عربی مادے",
+        "description": "عربی زبان کے ایک ہزار مادے مع اردو ترجمہ اور ان سے بنانے والے ہزاروں اردو میں مستعمل الفاظ کا آن لائن ٹول",
+        "link": "https://usamasarsari.com/tools/1000-arabic-root-words/",
+        "icon": "🔍"
+      },
+      {
+        "title": "اردو برقی قاعدہ",
+        "description": "اردو حروف و الفاظ سیکھنے کا جدید ڈیجیٹل قاعدہ جس میں کسی بھی حرف سے شروع ہونے والے، درمیان والے اور ختم ہونے والے بے شمار اردو الفاظ مع تصاویر دیکھ سکتے ہیں۔",
+        "link": "https://usamasarsari.com/tools/urdu-barqi-qaida/",
+        "icon": "📃"
+      },
+      {
+        "title": "سوال جواب",
+        "description": "کوئی بھی حرف یا لفظ لکھ کر اس کی تفصیلات معلوم کریں، نیز دینی یا ادبی سوالات کے جوابات سرچ کریں۔",
+        "link": "https://usamasarsari.com/istiqbalia/",
+        "icon": "⁉️"
+      }
+    ]
+  }
+]
